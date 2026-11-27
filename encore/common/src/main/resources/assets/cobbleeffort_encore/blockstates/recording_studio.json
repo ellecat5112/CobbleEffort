@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "cobbleeffort_encore:block/recording_studio"
+  },
+  "facing=east": {
+   "model": "cobbleeffort_encore:block/recording_studio",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "cobbleeffort_encore:block/recording_studio",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "cobbleeffort_encore:block/recording_studio",
+   "y": 270
+  }
+ }
+}

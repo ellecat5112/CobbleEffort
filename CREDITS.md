@@ -331,6 +331,10 @@ style (tempo, mode, groove, a synthesized "la-la" voice); no recordings, melodie
 used or shipped. The secret singer is a calm, monk-inspired robot made respectfully at the user's request, not a
 likeness of any real person. A non-commercial fan work, not affiliated with any of the voices' owners.
 
+CobbleEffort: Encore bundles **JLayer 1.0.1** (javazoom.net), the MP3 decoder its Recording Studio uses, unmodified as
+a nested library jar, under the GNU LGPL 2.1 (text in `encore/LICENSE-JLayer-LGPL.txt`, shipped in the release zip;
+source: Maven Central `javazoom:jlayer:1.0.1`). Songs players burn are their own responsibility.
+
 ## Code and data
 
 The build scripts, generator, data and resolver JSON are licensed under the

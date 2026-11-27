@@ -1,8 +1,25 @@
-CobbleEffort: Encore 0.1.1
+CobbleEffort: Encore 0.2.0
 ========================================
 
-A singing robot and 61 music discs for Cobblemon 1.8.4 (Minecraft 1.21.1, Fabric or NeoForge).
-Needs CobbleEffort: Distortion 0.17.0 or later (it adds the Music type and listens to jukeboxes).
+A singing robot, 61 music discs and a Recording Studio for your own songs, for Cobblemon 1.8.4
+(Minecraft 1.21.1, Fabric or NeoForge; put ONE jar in your mods folder: -fabric or -neoforge).
+Needs CobbleEffort: Distortion 0.17.0 or later (it adds the Music type and listens to jukeboxes) and
+Architectury API.
+
+RECORDING STUDIO: BURN YOUR OWN SONGS (0.2.0)
+Put MP3 or OGG files in the encore_music folder inside your Minecraft folder (.minecraft/encore_music; the
+Studio's Open folder button opens it). Craft a Recording Studio (amethyst shard, note block, amethyst shard /
+planks, jukebox, planks / three planks) and Blank Discs (four coal or charcoal round an amethyst shard makes two;
+or any music disc in a stonecutter). Hold a Blank Disc, use the Studio, pick a song, set its title and artist
+(read from the MP3's tags when it has them) and press Burn: the song uploads to the server and the disc in your
+hand becomes a Burned Disc. Play it in any jukebox: everyone nearby hears it, positioned at the jukebox like
+any record, and the jukebox stops when the song ends. Other players' games download the song the first time
+they hear it (it's cached in .minecraft/cobbleeffort_encore/cache). Burn over a Burned Disc to change its song.
+Songs are stored with the world (<world>/cobbleeffort_encore/tracks); a song burned twice is kept once.
+Server owners: game rules encoreUploads (true) and encoreMaxUploadMb (24); ops can also drop files into
+<world>/cobbleeffort_encore/import and use /encore import <file> [title], /encore tracks, /encore disc <id>
+[player] and /encore delete <id>. Only burn music you have the right to use (your own, or with permission).
+MP3 decoding: JLayer 1.0.1 (LGPL 2.1), bundled unmodified; see LICENSE-JLayer-LGPL.txt.
 
 MELODROID
 Melodroid (#3249, Music type) is a plain grey robot that sings. It was born when Meloetta's song echoed

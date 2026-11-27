@@ -2240,6 +2240,15 @@ the README explains how to put songs you own in with a resource pack. Music move
 Beat Drop, Harmonize, Autotune. Music hits Ghost, Psychic, Dragon and Crystal for 2x and Steel, Rock and Music for
 0.5x; Music Pokémon are weak to Dark, Ground and Steel and resist Normal, Fairy, Fighting and Music.
 
+**Recording Studio (Encore 0.2.0): burn your own songs.** Encore is now a code add-on (Architectury, like
+Distortion). Put MP3 or OGG files in `.minecraft/encore_music`, hold a **Blank Disc** (four coal round an amethyst shard
+makes two, or any music disc in a stonecutter) and use the **Recording Studio** (amethyst, note block, amethyst /
+planks, jukebox, planks / planks). Pick a song, give it a title and artist, and press Burn. The song uploads to the
+server (stored with the world, named by its SHA-1) and the disc becomes a **Burned Disc** that plays it in any jukebox,
+positioned at the jukebox, for everyone nearby; other players' games download it the first time they hear it, and the
+jukebox stops when the song ends. Game rules `encoreUploads` and `encoreMaxUploadMb`; ops: `/encore import|tracks|disc|delete`.
+MP3s are decoded by JLayer 1.0.1 (LGPL 2.1, bundled unmodified as a nested jar).
+
 ![The Encore singers](docs/encore.png)
 
 ## Digimon crossover (with CobbleEffort: Digital)

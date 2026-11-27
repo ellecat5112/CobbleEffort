@@ -665,7 +665,9 @@ forms via Cobblemon's cosmetic slot and aspects. Built against Cobblemon 1.8.4 /
   parses "<drive>[_shiny]". Rods lying in the xy plane get ry ~ +-90: their width `t` becomes depth and `t2` the in-plane
   width, and their broad faces are "east"/"west" (paint stripes there); near-vertical rods with a slight x lean flip
   the same way, so build tall cones as stacked boxes. `_boxmodel.layout` starts wide enough for the widest box.
-- **CobbleEffort: Encore** (`encore/`, a fifth add-on, data and assets only: no code, no Gradle; the user's request):
+- **CobbleEffort: Encore** (`encore/`, a fifth add-on; Architectury common/fabric/neoforge since 0.2.0, copied from
+  Fusion's setup; resources in `encore/common/src/main/resources`; `./gradlew build` in `encore/` ->
+  `build/libs/cobbleeffort-encore-<v>.zip`; the user's request):
   Melodroid (#3249, Music) + one evolution per type (#3250-3269, Music/<type>, 18 types + Shadow + Crystal) + a secret
   one (Omnitone #3270, Music/Psychic, a respectful monk-inspired robot; secret disc, never crafted). Roster, songs,
   signature moves: `tools/encore/encore_roster.py` (a song = (slug, title, bpm, mode, groove); the first per voice is
@@ -684,7 +686,23 @@ forms via Cobblemon's cosmetic slot and aspects. Built against Cobblemon 1.8.4 /
   `jukebox_song`, stonecutter recipes from `#minecraft:creeper_drop_music_discs`, drops via component drop entries);
   audio = ORIGINAL tunes from `tools/encore/compose.py` (additive formant "la-la" voice, ~43 s, mono 22 kHz Vorbis
   q0, ~145 KB): never download or ship the real songs (the user asked for MP3s; we declined: copyrighted).
-  `tools/encore/make_jar.py` -> `encore/build/libs/cobbleeffort-encore-<v>.zip`; make_share takes `--encore`.
+  make_share takes `--encore` (the -fabric jar). make_encore removes files of songs dropped from the roster and runs a
+  check (JSON, sounds, textures). **Recording Studio** (0.2.0, the user's request: their friend's own songs, with
+  permission): `StudioBlock` (hold `blank_disc`/`burned_disc`, use -> client `StudioScreen`, files from
+  `<game dir>/encore_music`, not a pause screen), chunked upload (`Packets`: C2S UploadStart/Chunk(30 000 B; serverbound
+  payloads cap at 32767)/End, S2C Status) -> `Uploads` (rules encoreUploads/encoreMaxUploadMb, SHA-1 + format check)
+  -> `Tracks` (<world>/cobbleeffort_encore/tracks/<sha1>.<mp3|ogg> + tracks.json; import/ + `/encore import|tracks|disc|
+  delete`) -> `BurnedDiscItem` (custom_data cobbleeffort_encore_track {id, format, size, seconds, title, artist};
+  jukebox_playable = the silent hour-long placeholder `encore_burned:disc`, its own namespace so Distortion's listener
+  ignores it). `Radio`: every 10 ticks per player, burned discs in jukeboxes within 64 blocks -> PlayTrack (elapsed
+  ticks) / StopTrack (Told = id + start tick, so a restart re-announces); stops the jukebox when the song ends; serves
+  RequestTrack as 256 KB TrackData chunks, 2 a tick. Client (`client/`): `EncoreClient` (cache <game dir>/
+  cobbleeffort_encore/cache/<sha1>.<fmt>), `DiscSound` (records, volume 4, linear; sound event `burned_disc` = streamed
+  `silence.ogg`) whose platform subclass hands the engine our stream (Fabric `FabricSoundInstance.getAudioStream`,
+  NeoForge `SoundInstance.getStream`), `Mp3Stream` (JLayer -> 16-bit MONO: stereo would not attenuate), `MonoStream`
+  (Minecraft's JOrbisAudioStream folded to mono). JLayer 1.0.1 (LGPL) is nested unmodified (`include` in both platform
+  builds) from `encore/libs/` (a copy of Central's jar: Central rate-limited this machine). The client half can't be
+  run here (no display): test MP3 decoding with the javac harness in the scratchpad (stubs for AudioStream/BufferUtils).
   Engine test: `scratchpad/tools/music_sim.js <sd> <distortion data> <encore data/cobbleeffort>`.
 - Paradox megas: `tools/megas/build.py --cobblemon <res>` (switches off every layer the stack's resolvers give the base
   form, since Cobblemon merges layers by name into the mega; config for all 22 in MEGAS: types, ability, stats = base + 100 with Ancient

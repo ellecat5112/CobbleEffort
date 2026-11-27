@@ -5962,7 +5962,7 @@ CUSTOM_ABILITIES["neonswarm"] = {
 sys.path.insert(0, str(TOOLS / "encore"))
 import encore_roster as _enc  # noqa: E402
 
-ENCORE_RES = ROOT / "encore" / "src" / "main" / "resources"
+ENCORE_RES = ROOT / "encore" / "common" / "src" / "main" / "resources"   # (Architectury since Encore 0.2.0)
 ENCORE_NS = _enc.NS
 # moves of CobbleEffort: Distortion (a required dependency of Encore): not in Cobblemon's Showdown, nor ours
 EXTERNAL_MOVES = {"shadowblitz", "shadowwave", "shadowrave", "shadowhold", "shadowstorm", "shardvolley", "prismbeam",

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " C ",
+  "CAC",
+  " C "
+ ],
+ "key": {
+  "C": {
+   "tag": "minecraft:coals"
+  },
+  "A": {
+   "item": "minecraft:amethyst_shard"
+  }
+ },
+ "result": {
+  "id": "cobbleeffort_encore:blank_disc",
+  "count": 2
+ }
+}

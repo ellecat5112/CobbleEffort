@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "cobbleeffort_encore",
+  "version": "${version}",
+  "name": "CobbleEffort: Encore",
+  "description": "Melodroid, a singing robot that evolves into a singer for every type when it hears the right song on a jukebox; 61 music discs; and the Recording Studio, which burns your own MP3 or OGG songs onto discs that play in any jukebox. Needs CobbleEffort: Distortion (the Music type and the jukebox evolutions).",
+  "authors": ["ellecat5112"],
+  "contact": {"sources": "https://github.com/ellecat5112/CobbleEffort"},
+  "license": "CC-BY-NC-4.0",
+  "icon": "cobbleeffort_encore.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["io.github.cobbleeffort.encore.fabric.EncoreFabric"],
+    "client": ["io.github.cobbleeffort.encore.fabric.EncoreFabricClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "architectury": ">=13.0.8",
+    "cobblemon": ">=1.8.4",
+    "cobbleeffort_distortion": ">=0.17.0"
+  }
+}

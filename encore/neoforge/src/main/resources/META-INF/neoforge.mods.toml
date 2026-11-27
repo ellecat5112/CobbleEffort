@@ -1,0 +1,48 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "CC-BY-NC-4.0"
+
+[[mods]]
+modId = "cobbleeffort_encore"
+version = "${version}"
+displayName = "CobbleEffort: Encore"
+authors = "ellecat5112"
+logoFile = "cobbleeffort_encore.png"
+description = '''
+Melodroid, a singing robot that evolves into a singer for every type when it hears the right song on a jukebox; 61 music discs; and the Recording Studio, which burns your own MP3 or OGG songs onto discs that play in any jukebox. Needs CobbleEffort: Distortion (the Music type and the jukebox evolutions).
+'''
+
+[[dependencies.cobbleeffort_encore]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.214,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.cobbleeffort_encore]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.cobbleeffort_encore]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.8,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.cobbleeffort_encore]]
+modId = "cobblemon"
+type = "required"
+versionRange = "[1.8.4,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.cobbleeffort_encore]]
+modId = "cobbleeffort_distortion"
+type = "required"
+versionRange = "[0.17.0,)"
+ordering = "AFTER"
+side = "BOTH"
