@@ -8,17 +8,18 @@
   "count": 1,
   "components": {
    "minecraft:jukebox_playable": {
-    "song": "cobbleeffort_encore:teto/kasane_territory"
+    "song": "cobbleeffort_encore:teto/birdbrain"
    },
    "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
    "minecraft:lore": [
+    "{\"translate\": \"item.cobbleeffort_encore.disc.evolves\", \"with\": [\"Tetoblaze\"], \"color\": \"light_purple\", \"italic\": false}",
     "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
     "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
    ],
-   "minecraft:custom_model_data": 794906,
+   "minecraft:custom_model_data": 794904,
    "minecraft:rarity": "rare",
    "minecraft:custom_data": {
-    "cobbleeffort_encore_disc": "teto/kasane_territory"
+    "cobbleeffort_encore_disc": "teto/birdbrain"
    }
   }
  }

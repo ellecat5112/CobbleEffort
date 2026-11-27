@@ -144,6 +144,7 @@ def main():
         icon(v, i).save(tex, optimize=True)
         write_json(RES / "assets" / NS / "models" / "item" / "disc" / f"{v['key']}_{slug}.json", {
             "parent": "minecraft:item/template_music_disc", "textures": {"layer0": f"{NS}:item/disc/{v['key']}_{slug}"}})
+    stale(discs)
     write_json(RES / "assets" / NS / "sounds.json", sounds)
     write_json(RES / "assets" / "minecraft" / "models" / "item" / "music_disc_13.json", {
         "parent": "minecraft:item/template_music_disc", "textures": {"layer0": "minecraft:item/music_disc_13"},
@@ -159,12 +160,28 @@ def main():
     })
     lp = RES / "assets" / NS / "lang" / "en_us.json"
     have = json.loads(lp.read_text()) if lp.exists() else {}
+    have = {k: v for k, v in have.items() if not k.startswith(f"jukebox_song.{NS}.")}   # songs since dropped
     have.update(lang)
     write_json(lp, dict(sorted(have.items())))
     meta(version())
     readme(discs)
     print(f"{len(discs)} discs, {sum(1 for _ in snd.rglob('*.ogg'))} songs, "
           f"{sum(f.stat().st_size for f in snd.rglob('*.ogg')) // 1024} KB of audio")
+
+
+def stale(discs):
+    """Removes the files of songs no longer in the roster (a voice's songs were changed)."""
+    keep = {f"{v['key']}/{slug}" for n, v, i, slug, *_ in discs}
+    for root, pattern, key in (
+            (RES / "assets" / NS / "sounds" / "music", "*/*.ogg", lambda f: f"{f.parent.name}/{f.stem}"),
+            (RES / "data" / NS / "jukebox_song", "*/*.json", lambda f: f"{f.parent.name}/{f.stem}"),
+            (RES / "data" / NS / "recipe" / "disc", "*.json", lambda f: f.stem.replace("_", "/", 1)),
+            (RES / "assets" / NS / "textures" / "item" / "disc", "*.png", lambda f: f.stem.replace("_", "/", 1)),
+            (RES / "assets" / NS / "models" / "item" / "disc", "*.json", lambda f: f.stem.replace("_", "/", 1))):
+        for f in root.glob(pattern):
+            if key(f) not in keep:
+                print("removed stale", f.relative_to(RES))
+                f.unlink()
 
 
 def meta(v):

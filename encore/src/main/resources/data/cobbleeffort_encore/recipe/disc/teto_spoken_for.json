@@ -8,17 +8,17 @@
   "count": 1,
   "components": {
    "minecraft:jukebox_playable": {
-    "song": "cobbleeffort_encore:teto/fukkireta"
+    "song": "cobbleeffort_encore:teto/spoken_for"
    },
    "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
    "minecraft:lore": [
     "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
     "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
    ],
-   "minecraft:custom_model_data": 794905,
+   "minecraft:custom_model_data": 794906,
    "minecraft:rarity": "rare",
    "minecraft:custom_data": {
-    "cobbleeffort_encore_disc": "teto/fukkireta"
+    "cobbleeffort_encore_disc": "teto/spoken_for"
    }
   }
  }

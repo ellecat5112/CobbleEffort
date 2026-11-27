@@ -30,14 +30,14 @@ VOICES = [
                        "user's Sp. Atk stat.")),
     dict(key="teto", voice="Kasane Teto", type="fire", species="tetoblaze", name="Tetoblaze", dex=3251,
          colour=(214, 56, 76), stats=(80, 100, 70, 105, 70, 100), ability="flashfire",
-         songs=[("override", "Override", 160, "minor", "electro"),
-                ("fukkireta", "Fukkireta", 120, "major", "disco"),
-                ("kasane_territory", "Kasane Territory", 150, "dorian", "rock")],
+         songs=[("birdbrain", "Birdbrain", 150, "major", "electro"),          # (the user's picks, Encore 0.1.1)
+                ("machine_love", "Machine Love", 122, "dorian", "disco"),
+                ("spoken_for", "Spoken For", 136, "minor", "pop")],
          timbre="nasal", register=7,
-         sig=dict(id="override", base="torchsong", category="Special", basePower=85, accuracy=100, pp=10,
+         sig=dict(id="birdbrain", base="torchsong", category="Special", basePower=85, accuracy=100, pp=10,
                   desc="Has a 100% chance to raise the user's Special Attack by 1.",
-                  lang="The user overrides the target's sound with a blazing, chiming beat. This raises the user's "
-                       "Sp. Atk stat.")),
+                  lang="The user sings a giddy, bird-brained tune so loud it sets the air alight. This raises the "
+                       "user's Sp. Atk stat.")),
     dict(key="neru", voice="Akita Neru", type="electric", species="neruvolt", name="Neruvolt", dex=3252,
          colour=(240, 200, 40), stats=(65, 60, 65, 120, 85, 130), ability="motordrive",
          songs=[("gocha_gocha_urusee", "Gocha Gocha Urusee!", 166, "minor", "metal"),

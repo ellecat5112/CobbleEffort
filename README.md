@@ -2212,7 +2212,7 @@ voice's song (Vocal Synth: its sound moves take its other type; or a type abilit
 | # | Singer | Types | Inspired by | Evolution song / signature move |
 |---|---|---|---|---|
 | 3250 | Mikumarine | Music/Water | Hatsune Miku | World is Mine |
-| 3251 | Tetoblaze | Music/Fire | Kasane Teto | Override |
+| 3251 | Tetoblaze | Music/Fire | Kasane Teto | Birdbrain |
 | 3252 | Neruvolt | Music/Electric | Akita Neru | Gocha Gocha Urusee! |
 | 3253 | Kaitofrost | Music/Ice | KAITO | Snowman |
 | 3254 | Rintanium | Music/Steel | Kagamine Rin | Meltdown |

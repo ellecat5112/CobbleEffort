@@ -1,4 +1,4 @@
-CobbleEffort: Encore 0.1.0
+CobbleEffort: Encore 0.1.1
 ========================================
 
 A singing robot and 61 music discs for Cobblemon 1.8.4 (Minecraft 1.21.1, Fabric or NeoForge).
@@ -17,7 +17,7 @@ named after that voice's song. The disc's tooltip says which singer it makes.
 
 Song (evolution disc)                      Evolves into
   Hatsune Miku - World is Mine             Mikumarine (Water), signature move World is Mine
-  Kasane Teto - Override                   Tetoblaze (Fire), signature move Override
+  Kasane Teto - Birdbrain                  Tetoblaze (Fire), signature move Birdbrain
   Akita Neru - Gocha Gocha Urusee!         Neruvolt (Electric), signature move Gocha Gocha Urusee!
   KAITO - Snowman                          Kaitofrost (Ice), signature move Snowman
   Kagamine Rin - Meltdown                  Rintanium (Steel), signature move Meltdown
@@ -52,9 +52,9 @@ data/cobbleeffort_encore/jukebox_song/<voice>/<song>.json (length_in_seconds; th
   Hatsune Miku - World is Mine                         assets/cobbleeffort_encore/sounds/music/miku/world_is_mine.ogg
   Hatsune Miku - Senbonzakura                          assets/cobbleeffort_encore/sounds/music/miku/senbonzakura.ogg
   Hatsune Miku - Melt                                  assets/cobbleeffort_encore/sounds/music/miku/melt.ogg
-  Kasane Teto - Override                               assets/cobbleeffort_encore/sounds/music/teto/override.ogg
-  Kasane Teto - Fukkireta                              assets/cobbleeffort_encore/sounds/music/teto/fukkireta.ogg
-  Kasane Teto - Kasane Territory                       assets/cobbleeffort_encore/sounds/music/teto/kasane_territory.ogg
+  Kasane Teto - Birdbrain                              assets/cobbleeffort_encore/sounds/music/teto/birdbrain.ogg
+  Kasane Teto - Machine Love                           assets/cobbleeffort_encore/sounds/music/teto/machine_love.ogg
+  Kasane Teto - Spoken For                             assets/cobbleeffort_encore/sounds/music/teto/spoken_for.ogg
   Akita Neru - Gocha Gocha Urusee!                     assets/cobbleeffort_encore/sounds/music/neru/gocha_gocha_urusee.ogg
   Akita Neru - Tsumanne?                               assets/cobbleeffort_encore/sounds/music/neru/tsumanne.ogg
   Akita Neru - Okay, Green Is the Enemy                assets/cobbleeffort_encore/sounds/music/neru/ok_green_is_the_enemy.ogg
@@ -127,7 +127,7 @@ Music Pokémon are weak to Dark, Ground and Steel, and resist Normal, Fairy, Fig
     Evolve Melodroid: send it out within 20 blocks of a jukebox playing the Encore disc "Hatsune Miku - World is Mine" (any music disc becomes it in a stonecutter).
 #3251 Tetoblaze (Music / Fire): Vocal Synth / Flash Fire / Punk Rock; 80/100/70/105/70/100
     A robot idol with two great red drill-curls tipped with flame, a grey red-trimmed uniform, red LED eyes and a baguette.
-    Evolve Melodroid: send it out within 20 blocks of a jukebox playing the Encore disc "Kasane Teto - Override" (any music disc becomes it in a stonecutter).
+    Evolve Melodroid: send it out within 20 blocks of a jukebox playing the Encore disc "Kasane Teto - Birdbrain" (any music disc becomes it in a stonecutter).
 #3252 Neruvolt (Music / Electric): Vocal Synth / Motor Drive / Punk Rock; 65/60/65/120/85/130
     A robot idol with one long golden side ponytail clipped with a glowing lightning bolt, a yellow tie, a black yellow-trimmed skirt, amber LED eyes and a glowing flip phone.
     Evolve Melodroid: send it out within 20 blocks of a jukebox playing the Encore disc "Akita Neru - Gocha Gocha Urusee!" (any music disc becomes it in a stonecutter).

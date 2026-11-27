@@ -6568,6 +6568,13 @@ def main():
         (data / "moves" / f"{mid}.js").write_text(js)
         lang[f"cobblemon.move.{mid}"] = mv["name"]
         lang[f"cobblemon.move.{mid}.desc"] = mv["lang"]
+    enc_moves = {mid for mid, mv in CUSTOM_MOVES.items() if mv.get("encore")}   # Encore's moves since dropped
+    for f in (ENCORE_RES / "data" / MOD / "moves").glob("*.js"):
+        if f.stem not in enc_moves:
+            f.unlink()
+    for k in [k for k in elang if k.startswith("cobblemon.move.")]:
+        if k.split(".")[2] not in enc_moves:
+            elang.pop(k)
     data, lang = CORE_RES / "data" / MOD, core_lang
     for aid, ab in CUSTOM_ABILITIES.items():
         adata, alang = (ENCORE_RES / "data" / MOD, elang) if ab.get("encore") else (data, lang)
