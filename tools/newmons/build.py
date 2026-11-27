@@ -5952,6 +5952,196 @@ CUSTOM_ABILITIES["neonswarm"] = {
             "back into a single Ufly when its HP becomes low. Only works from level 20.",
 }
 
+# --- CobbleEffort: Encore (#3249-3270, the user's request): Melodroid, a plain grey singing robot tied to Meloetta and
+# the paradox Pokémon, evolves into a Music + <type> singer for every type (all 18 + Distortion's Shadow and Crystal)
+# when it is out of its ball within 20 blocks of a jukebox playing that singer's song (Distortion's EncoreJukebox gives
+# it the forced aspect encore_<voice>_<song>; each evolution requires its aspect), plus a secret one. Each singer is
+# inspired by a singing-synthesizer voice and knows a signature move named after that voice's song. Roster, songs and
+# signature moves: tools/encore/encore_roster.py; discs and audio: tools/encore/make_encore.py. Label "encore": written
+# into the Encore add-on's tree (encore/src/main/resources), like the Digimon into Digital's.
+sys.path.insert(0, str(TOOLS / "encore"))
+import encore_roster as _enc  # noqa: E402
+
+ENCORE_RES = ROOT / "encore" / "src" / "main" / "resources"
+ENCORE_NS = _enc.NS
+# moves of CobbleEffort: Distortion (a required dependency of Encore): not in Cobblemon's Showdown, nor ours
+EXTERNAL_MOVES = {"shadowblitz", "shadowwave", "shadowrave", "shadowhold", "shadowstorm", "shardvolley", "prismbeam",
+                  "glassguard", "refraction", "crystalcrash"}
+ENC = dict(male=-1, egg_groups=["undiscovered"], friendship=70, catch=45, growth="medium_fast", shoulder=False,
+           walk=0.3, egg=[], evolve=None, labels=["encore", "paradox"])
+ENC_TM = BASIC_TM + ["hypervoice", "sing", "perishsong", "snarl", "uproar", "echoedvoice", "disarmingvoice",
+                     "helpinghand", "encore", "metronome", "boomburst", "gigaimpact", "hyperbeam", "calmmind",
+                     "charm", "taunt", "psychup", "batonpass", "lightscreen", "reflect"]
+ENC_TYPE = {   # level moves (5, rising power), TMs, a held-item drop
+    "water": (["bubblebeam", "waterpulse", "aquaring", "surf", "hydropump"],
+              ["surf", "scald", "raindance", "icywind", "muddywater"], "cobblemon:mystic_water"),
+    "fire": (["ember", "incinerate", "flamethrower", "heatwave", "fireblast"],
+             ["flamethrower", "fireblast", "willowisp", "sunnyday", "overheat"], "cobblemon:charcoal_stick"),
+    "electric": (["thundershock", "chargebeam", "thunderbolt", "discharge", "thunder"],
+                 ["thunderbolt", "thunder", "voltswitch", "thunderwave", "electricterrain"], "cobblemon:magnet"),
+    "ice": (["icywind", "aurorabeam", "icebeam", "freezedry", "blizzard"],
+            ["icebeam", "blizzard", "snowscape", "frostbreath", "auroraveil"], "cobblemon:never_melt_ice"),
+    "steel": (["metalclaw", "mirrorshot", "flashcannon", "irondefense", "steelbeam"],
+              ["flashcannon", "ironhead", "irondefense", "steelbeam", "gyroball"], "cobblemon:metal_coat"),
+    "bug": (["strugglebug", "bugbite", "lunge", "bugbuzz", "quiverdance"],
+            ["bugbuzz", "uturn", "xscissor", "leechlife", "pounce"], "cobblemon:silver_powder"),
+    "fighting": (["machpunch", "forcepalm", "brickbreak", "drainpunch", "closecombat"],
+                 ["brickbreak", "closecombat", "bulkup", "focusblast", "drainpunch"], "cobblemon:black_belt"),
+    "poison": (["acid", "poisonfang", "sludgebomb", "toxicspikes", "gunkshot"],
+               ["sludgebomb", "gunkshot", "venoshock", "toxicspikes", "poisonjab"], "cobblemon:poison_barb"),
+    "grass": (["magicalleaf", "gigadrain", "energyball", "petaldance", "leafstorm"],
+              ["energyball", "gigadrain", "solarbeam", "grassknot", "grassyterrain"], "cobblemon:miracle_seed"),
+    "ground": (["mudslap", "bulldoze", "earthpower", "drillrun", "earthquake"],
+               ["earthquake", "earthpower", "bulldoze", "stealthrock", "sandstorm"], "cobblemon:soft_sand"),
+    "flying": (["gust", "aircutter", "airslash", "tailwind", "hurricane"],
+               ["airslash", "hurricane", "tailwind", "uturn", "fly"], "cobblemon:sharp_beak"),
+    "psychic": (["confusion", "psybeam", "psychic", "calmmind", "futuresight"],
+                ["psychic", "psyshock", "futuresight", "trickroom", "expandingforce"], "cobblemon:twisted_spoon"),
+    "ghost": (["astonish", "hex", "nightshade", "shadowball", "phantomforce"],
+              ["shadowball", "hex", "willowisp", "poltergeist", "nightshade"], "cobblemon:spell_tag"),
+    "dragon": (["dragonbreath", "dragontail", "dragonclaw", "dragondance", "outrage"],
+               ["dragonclaw", "dragonpulse", "outrage", "dragondance", "breakingswipe"], "cobblemon:dragon_fang"),
+    "dark": (["bite", "snarl", "suckerpunch", "nastyplot", "darkpulse"],
+             ["darkpulse", "crunch", "nastyplot", "knockoff", "foulplay"], "cobblemon:black_glasses"),
+    "normal": (["quickattack", "swift", "bodyslam", "uproar", "boomburst"],
+               ["bodyslam", "swift", "hypervoice", "doubleedge", "workup"], "cobblemon:silk_scarf"),
+    "rock": (["rockthrow", "rocktomb", "rockslide", "stoneedge", "headsmash"],
+             ["rockslide", "stoneedge", "stealthrock", "sandstorm", "powergem"], "cobblemon:hard_stone"),
+    "fairy": (["fairywind", "drainingkiss", "dazzlinggleam", "moonblast", "mistyterrain"],
+              ["dazzlinggleam", "moonblast", "drainingkiss", "mistyterrain", "playrough"], "cobblemon:fairy_feather"),
+    "shadow": (["shadowblitz", "shadowwave", "shadowrave", "shadowhold", "shadowstorm"],
+               ["darkpulse", "shadowball", "nastyplot", "foulplay", "hex"], "cobblemon:black_glasses"),
+    "crystal": (["shardvolley", "prismbeam", "glassguard", "refraction", "crystalcrash"],
+                ["powergem", "stealthrock", "flashcannon", "lightscreen", "reflect"], "minecraft:amethyst_shard"),
+}
+MUSIC_MOVES = {   # Music-type moves (CobbleEffort: Distortion's Music type), shipped with Encore
+    "hum": {"encore": True, "base": "disarmingvoice", "num": -5001, "name": "Hum", "type": "Music", "category": "Special",
+            "basePower": 40, "accuracy": True, "pp": 30,
+            "desc": "This move does not check accuracy. Hits foes. Sound move.", "shortDesc": "Never misses.",
+            "lang": "The user hums a little tune that rings in the foes' ears. This attack never misses."},
+    "vocalburst": {"encore": True, "base": "hypervoice", "num": -5002, "name": "Vocal Burst", "type": "Music",
+                   "category": "Special", "basePower": 90, "accuracy": 100, "pp": 10, "target": "normal",
+                   "desc": "No additional effect. Sound move.", "shortDesc": "No additional effect.",
+                   "lang": "The user sings out with all its voice, a blast of pure sound."},
+    "crescendo": {"encore": True, "base": "overheat", "num": -5003, "name": "Crescendo", "type": "Music",
+                  "category": "Special", "basePower": 130, "accuracy": 90, "pp": 5,
+                  "flags": {"protect": 1, "mirror": 1, "metronome": 1, "sound": 1, "bypasssub": 1},
+                  "desc": "Lowers the user's Special Attack by 2. Sound move.", "shortDesc": "Lowers the user's Sp. Atk by 2.",
+                  "lang": "The user's song swells louder and louder until it crashes over the target. Its voice is "
+                          "worn out afterward, harshly lowering its Sp. Atk stat."},
+    "beatdrop": {"encore": True, "base": "zenheadbutt", "num": -5004, "name": "Beat Drop", "type": "Music",
+                 "category": "Physical", "basePower": 85, "accuracy": 100, "pp": 15,
+                 "flags": {"contact": 1, "protect": 1, "mirror": 1, "metronome": 1},
+                 "desc": "Has a 20% chance to make the target flinch.", "shortDesc": "20% chance to make the target flinch.",
+                 "lang": "The user waits for the beat to drop, then slams into the target with it. It may make the "
+                         "target flinch."},
+    "harmonize": {"encore": True, "base": "calmmind", "num": -5005, "name": "Harmonize", "type": "Music",
+                  "category": "Status", "pp": 20,
+                  "desc": "Raises the user's Special Attack and Special Defense by 1.",
+                  "shortDesc": "Raises the user's Sp. Atk and Sp. Def by 1.",
+                  "lang": "The user tunes its whole body into harmony. This raises its Sp. Atk and Sp. Def stats."},
+    "autotune": {"encore": True, "base": "workup", "num": -5006, "name": "Autotune", "type": "Music",
+                 "category": "Status", "pp": 20, "boosts": {"spa": 1, "accuracy": 1},
+                 "desc": "Raises the user's Special Attack and accuracy by 1.",
+                 "shortDesc": "Raises the user's Sp. Atk and accuracy by 1.",
+                 "lang": "The user corrects every note it sings. This raises its Sp. Atk stat and accuracy."},
+}
+CUSTOM_MOVES.update(MUSIC_MOVES)
+for _n, _v in enumerate(_enc.ALL):                   # the signature moves, named after the evolution songs
+    _sig = dict(_v["sig"])
+    _id = _sig.pop("id")
+    _desc = _sig.pop("desc")
+    if "js" in _sig:                                  # a whole move of its own (Inner Peace)
+        CUSTOM_MOVES[_id] = {"encore": True, "name": _v["songs"][0][1], "js": _sig["js"], "lang": _sig["lang"]}
+        continue
+    CUSTOM_MOVES[_id] = {"encore": True, "num": -5011 - _n, "name": _v["songs"][0][1],
+                         "type": _sig.pop("type", _v["type"].title()), **_sig,
+                         "desc": _desc, "shortDesc": _desc}
+CUSTOM_ABILITIES["vocalsynth"] = {
+    "encore": True, "name": "Vocal Synth",
+    "lang": "The Pokémon's synthesized voice takes on its other type: its sound-based moves become that type.",
+    "js": ("{\n  onModifyTypePriority: -1,\n  onModifyType(move, pokemon) {\n"
+           "    if (!move.flags['sound'] || move.id === 'struggle' || pokemon.volatiles['dynamax']) return;\n"
+           "    const types = pokemon.getTypes();\n"
+           "    const t = types.find(x => x !== 'Music') || types[0];\n"
+           "    if (t === 'Shadow') return;\n"
+           "    move.type = t;\n  },\n"
+           "  flags: {}, name: \"Vocal Synth\", rating: 3, num: -5101,\n}\n"),
+}
+_ABIL = {"swiftswim": "Swift Swim", "flashfire": "Flash Fire", "motordrive": "Motor Drive", "icebody": "Ice Body",
+         "steelworker": "Steelworker", "swarm": "Swarm", "ironfist": "Iron Fist", "poisontouch": "Poison Touch",
+         "leafguard": "Leaf Guard", "sandforce": "Sand Force", "bigpecks": "Big Pecks", "synchronize": "Synchronize",
+         "cursedbody": "Cursed Body", "roughskin": "Rough Skin", "moxie": "Moxie", "scrappy": "Scrappy",
+         "solidrock": "Solid Rock", "cutecharm": "Cute Charm", "pressure": "Pressure", "prismarmor": "Prism Armor",
+         "serenegrace": "Serene Grace"}
+
+
+def _disc_drop(v, slug, pct):
+    import make_encore
+    n = next(i for i, s in enumerate(_enc.songs(), 1) if s[0] is v and s[2] == slug)
+    st = make_encore.disc_stack(v, next(i for i, s in enumerate(v["songs"]) if s[0] == slug), slug, n)
+    return ({"item": st["id"], "components": st["components"]}, None, pct)
+
+
+ENC_EARLY = [(1, "hum"), (1, "growl"), (1, "sing"), (5, "round"), (9, "disarmingvoice"), (13, "echoedvoice"),
+             (17, "vocalburst"), (21, "supersonic"), (25, "harmonize"), (29, "hypervoice"), (33, "autotune"),
+             (37, "beatdrop"), (41, "perishsong"), (45, "crescendo")]
+_evos = [(v["species"], 1, [v["sig"]["id"]], [{"variant": "properties", "target": f"aspect={_enc.aspect(v, v['songs'][0][0])}"}])
+         for v in _enc.ALL]
+SPECIES["melodroid"] = {**ENC, "labels": ["encore", "encore_singer", "paradox"],   # encore_singer: the jukebox listens
+    "dex": _enc.BASE["dex"], "name": _enc.BASE["name"], "line": "encore", "types": ["music"],
+    "stats": stats(55, 50, 55, 65, 60, 55), "ev": evs(special_attack=1), "exp": 66, "height": 9, "weight": 300,
+    "abilities": ["punkrock", "soundproof", "h:quarkdrive"], "ability_names": "Punk Rock / Soundproof / Quark Drive",
+    "moves": ENC_EARLY, "tm": ENC_TM,
+    "drops": [("minecraft:note_block", "0-1", None), ("minecraft:iron_nugget", "1-3", None),
+              ("cobblemon:metal_coat", None, 3.0), _disc_drop(_enc.SECRET, "inner_peace", 1.5)],
+    "evolve": _evos[0], "evolve_alt": _evos[1:],
+    "entry": ("Born when Meloetta's song echoed through a paradox rift into a scrapped robot. It copies any voice it "
+              "hears, and the right song on a jukebox changes it for good."),
+    "spawns": [spawn("melodroid-meadows", "rare", "8-24", 1.0,
+                     {"canSeeSky": True, "timeRange": "day",
+                      "biomes": ["minecraft:meadow", "minecraft:cherry_grove", "minecraft:flower_forest",
+                                 "minecraft:sunflower_plains", "minecraft:plains"]}),
+               spawn("melodroid-ancient-city", "uncommon", "20-40", 1.0, {"structures": ["minecraft:ancient_city"]})],
+    "how": ["Wild: rare by day in meadows, cherry groves, flower forests and plains; uncommon in ancient cities.",
+            "Evolves into a singer of every type: send it out within 20 blocks of a jukebox playing that singer's "
+            "Encore disc (needs CobbleEffort: Distortion)."],
+}
+for _v in _enc.ALL:
+    _t = _v["type"]
+    _lv, _tm, _held = ENC_TYPE["psychic" if _v["key"] == "secret" else _t]
+    _sig_id = _v["sig"]["id"]
+    _secret = _v["key"] == "secret"
+    SPECIES[_v["species"]] = {**ENC,
+        "dex": _v["dex"], "name": _v["name"], "line": "encore", "types": ["music", _t],
+        "stats": stats(*_v["stats"]), "ev": evs(special_attack=2 if _v["stats"][3] >= _v["stats"][1] else 0,
+                                                 attack=2 if _v["stats"][1] > _v["stats"][3] else 0, hp=1 if _secret else 0),
+        "exp": 260 if _secret else 175, "height": 15, "weight": 450,
+        "catch": 3 if _secret else 45, "fly": False,
+        "abilities": (["vocalsynth", "serenegrace", "h:innerfocus"] if _secret else
+                      ["vocalsynth", _v["ability"], "h:punkrock"]),
+        "ability_names": ("Vocal Synth / Serene Grace / Inner Focus" if _secret else
+                          f"Vocal Synth / {_ABIL[_v['ability']]} / Punk Rock"),
+        "moves": [(1, _sig_id), (1, "hum"), (1, "sing"), (1, "round"), (1, "growl"), (8, "disarmingvoice"),
+                  (14, "echoedvoice"), (20, _lv[0]), (26, "vocalburst"), (32, _lv[1]), (38, "harmonize"),
+                  (44, _lv[2]), (50, "hypervoice"), (56, _lv[3]), (62, "crescendo"), (68, _lv[4])],
+        "tm": ENC_TM + [m for m in _tm if m not in ENC_TM],
+        "drops": [("minecraft:note_block", "0-1", None), (_held, None, 6.0)]
+                 + [_disc_drop(_v, s[0], 1.5 if _secret else 3.0) for s in _v["songs"]],
+        "entry": (("A singer no one has ever heard of. It sits in stillness, chanting so calmly that everyone who "
+                   "listens feels at peace, and it never raises its voice in anger.") if _secret else
+                  (f"A Melodroid that heard \"{_v['songs'][0][1]}\" and took on the voice it was sung in. Its "
+                   f"{_t.title()}-type core glows brighter the louder it sings.")),
+        "spawns": [],
+        "how": ([f"Evolve Melodroid: send it out within 20 blocks of a jukebox playing the secret disc (??? - "
+                 f"{_v['songs'][0][1]}), which Melodroid drops, very rarely."] if _secret else
+                [f"Evolve Melodroid: send it out within 20 blocks of a jukebox playing the Encore disc "
+                 f"\"{_v['voice']} - {_v['songs'][0][1]}\" (any music disc becomes it in a stonecutter)."]),
+    }
+SPECIES["spectria"]["fly"] = SPECIES["omnitone"]["fly"] = True
+LINES["encore"] = ["melodroid"] + [v["species"] for v in _enc.ALL]
+
+
 def ascii_name(name):
     """The species json's name, in plain ASCII like Cobblemon's own ("Flabebe"): Cobblemon builds the lang key and the
     Showdown id from it and drops other letters, so "Flambéer" would look for cobbleeffort.species.flamber.name. The
@@ -6183,7 +6373,8 @@ def species_json(sp):
             "combat": {"willDefendOwner": True, "willDefendSelf": sp != "cavitot"},
         },
         "drops": {"amount": 2, "entries": [
-            {"item": item, **({"quantityRange": q} if q else {}), **({"percentage": p} if p else {})}
+            {**(item if isinstance(item, dict) else {"item": item}), **({"quantityRange": q} if q else {}),
+             **({"percentage": p} if p else {})}
             for item, q, p in c["drops"]]},
         "moves": [f"{lv}:{mv}" for lv, mv in c["moves"]] + [f"egg:{m}" for m in c["egg"]] + [f"tm:{m}" for m in c["tm"]],
     })
@@ -6238,7 +6429,7 @@ def check(showdown):
     for sp, c in SPECIES.items():
         evo_moves = (c["evolve"][2] if c["evolve"] else []) + (c["evolve_stone"][2] if c.get("evolve_stone") else [])
         for mv in [m for _, m in c["moves"]] + c["tm"] + c["egg"] + evo_moves:
-            if mv not in moves and mv not in CUSTOM_MOVES:
+            if mv not in moves and mv not in CUSTOM_MOVES and mv not in EXTERNAL_MOVES:
                 bad.append(f"{sp}: move {mv}")
         for eg in c["egg_groups"]:                           # Cobblemon's EggGroup ids (a wrong one stops the server)
             if eg not in EGG_GROUPS:
@@ -6252,6 +6443,10 @@ def check(showdown):
 
 def is_digimon(sp):
     return "digimon" in SPECIES[sp].get("labels", [])
+
+
+def is_encore(sp):
+    return "encore" in SPECIES[sp].get("labels", [])
 
 
 def remove_core_copy(sp, core_lang):
@@ -6289,14 +6484,17 @@ def main():
     core_lang = lang
     dlang_path = DIGI_RES / "assets" / DIGI_NS / "lang" / "en_us.json"
     dlang = json.loads(dlang_path.read_text())
+    elang_path = ENCORE_RES / "assets" / ENCORE_NS / "lang" / "en_us.json"      # (make_encore.py writes the discs')
+    elang = json.loads(elang_path.read_text()) if elang_path.exists() else {}
     manifest, readme = [], []
     for sp, c in SPECIES.items():
         digi = is_digimon(sp)
         if digi:
             remove_core_copy(sp, core_lang)
-        RES = DIGI_RES if digi else CORE_RES
+        enc = is_encore(sp)
+        RES = DIGI_RES if digi else ENCORE_RES if enc else CORE_RES
         data = RES / "data" / MOD
-        lang = dlang if digi else core_lang
+        lang = dlang if digi else elang if enc else core_lang
         build_model(sp)
         for stale in (data / "species").glob(f"*/{sp}.json"):      # a species that moved to another line's folder
             if stale.parent.name != c["line"]:
@@ -6340,7 +6538,7 @@ def main():
                                  "retextured": f"{MOD}:textures/pokemon/{folder(sp)}/{mod_name}{sfx}.png"})
         types = " / ".join(t.title() for t in c["types"])
         st = c["stats"]
-        if digi:                                             # Digimon are listed in the Digital add-on, not here
+        if digi or enc:                                      # Digimon / Encore are listed in their add-ons, not here
             (TOOLS / "readme" / f"_new_{sp}.json").unlink(missing_ok=True)
             continue
         write_json(TOOLS / "readme" / f"_new_{sp}.json", {
@@ -6355,12 +6553,14 @@ def main():
             for k in (f"cobblemon.move.{mid}", f"cobblemon.move.{mid}.desc"):
                 core_lang.pop(k, None)
             data, lang = DIGI_RES / "data" / MOD, dlang
+        elif mv.get("encore"):                               # Music moves and the singers' signatures: Encore's jar
+            data, lang = ENCORE_RES / "data" / MOD, elang
         else:
             data, lang = CORE_RES / "data" / MOD, core_lang
         if "js" in mv:                                       # a whole move of our own (with its own condition)
             js = mv["js"]
         else:                                                # a twist on an existing move
-            fields = {k: v for k, v in mv.items() if k not in ("base", "lang", "digital")}
+            fields = {k: v for k, v in mv.items() if k not in ("base", "lang", "digital", "encore")}
             fields.update(isNonstandard=None, zMove={"basePower": 140}, maxMove={"basePower": 130})
             js = f'Object.assign({{}}, Dex.data.Moves["{mv['base']}"], {json.dumps(fields)})\n'
         lang.update(mv.get("battle", {}))
@@ -6370,11 +6570,12 @@ def main():
         lang[f"cobblemon.move.{mid}.desc"] = mv["lang"]
     data, lang = CORE_RES / "data" / MOD, core_lang
     for aid, ab in CUSTOM_ABILITIES.items():
-        (data / "abilities").mkdir(parents=True, exist_ok=True)
-        (data / "abilities" / f"{aid}.js").write_text(ab["js"])
-        lang[f"cobblemon.ability.{aid}"] = ab["name"]
-        lang[f"cobblemon.ability.{aid}.desc"] = ab["lang"]
-        lang.update(ab.get("battle", {}))
+        adata, alang = (ENCORE_RES / "data" / MOD, elang) if ab.get("encore") else (data, lang)
+        (adata / "abilities").mkdir(parents=True, exist_ok=True)
+        (adata / "abilities" / f"{aid}.js").write_text(ab["js"])
+        alang[f"cobblemon.ability.{aid}"] = ab["name"]
+        alang[f"cobblemon.ability.{aid}.desc"] = ab["lang"]
+        alang.update(ab.get("battle", {}))
     for name, order, key, mons in STARTER_CATEGORIES:
         write_json(data / "starters" / f"{key}.json", {
             "name": name, "order": order, "displayName": f"cobblemon.starterselection.category.{key}",
@@ -6399,7 +6600,8 @@ def main():
     write_json(lang_path, dict(sorted(lang.items())))
     write_json(data / "dexes" / "cobbleeffort.json", {
         "type": "cobblemon:simple_pokedex_def", "id": f"{MOD}:cobbleeffort", "sortOrder": 30,
-        "entries": [f"{MOD}:{sp}" for sp in sorted(SPECIES, key=lambda s: SPECIES[s]["dex"]) if not is_digimon(sp)]})
+        "entries": [f"{MOD}:{sp}" for sp in sorted(SPECIES, key=lambda s: SPECIES[s]["dex"])
+                    if not is_digimon(sp) and not is_encore(sp)]})
     # the Digimon's own Pokédex, added by the Digital jar (its own dex_additions path, so neither jar overrides the other)
     ddata = DIGI_RES / "data" / MOD
     write_json(ddata / "dexes" / "digimon.json", {
@@ -6412,9 +6614,42 @@ def main():
     digital_readme([sp for sp in sorted(SPECIES, key=lambda s: SPECIES[s]["dex"]) if is_digimon(sp)])
     import digital_check                                     # the Digital tree has no validateData of its own
     digital_check.run(DIGI_RES, MOD)
+    encore_out([sp for sp in sorted(SPECIES, key=lambda s: SPECIES[s]["dex"]) if is_encore(sp)], elang, elang_path)
+    digital_check.run(ENCORE_RES, MOD)
     write_json(data / "dex_additions" / "national.json", {"dexId": "cobblemon:national", "entries": [f"{MOD}:cobbleeffort"]})
     write_json(TOOLS / "preview" / "manifest_newmons.json", manifest)
     readme_table(readme)
+
+
+def encore_out(sps, elang, elang_path):
+    """CobbleEffort: Encore's own Pokédex (added to the national one from its own namespace), lang and the species
+    list in encore/README.txt (between its "-- Encore Pokémon (generated) --" and "-- end --" lines)."""
+    edata = ENCORE_RES / "data" / MOD
+    write_json(edata / "dexes" / "encore.json", {"type": "cobblemon:simple_pokedex_def", "id": f"{MOD}:encore",
+                                                 "sortOrder": 32, "entries": [f"{MOD}:{sp}" for sp in sps]})
+    write_json(ENCORE_RES / "data" / ENCORE_NS / "dex_additions" / "national.json",
+               {"dexId": "cobblemon:national", "entries": [f"{MOD}:encore"]})
+    elang["cobblemon.ui.pokedex.region.encore"] = "Encore"
+    write_json(elang_path, dict(sorted(elang.items())))
+    out = ROOT / "encore" / "README.txt"
+    if not out.exists():
+        return
+    lines = []
+    for sp in sps:
+        c = SPECIES[sp]
+        st = c["stats"]
+        if sp == "omnitone":                                 # the secret stays secret
+            lines.append(f"#{c['dex']} ???: a secret singer, for those who find the secret disc.")
+            continue
+        lines.append(f"#{c['dex']} {c['name']} ({' / '.join(t.title() for t in c['types'])}): {c['ability_names']}; "
+                     f"{st['hp']}/{st['attack']}/{st['defence']}/{st['special_attack']}/{st['special_defence']}/"
+                     f"{st['speed']}")
+        lines.append(f"    {c['look'][0].upper() + c['look'][1:]}.")
+        lines += [f"    {h}" for h in c["how"]]
+    text = out.read_text()
+    a = text.index("-- Encore Pokémon (generated) --")
+    b = text.index("-- end --", a)
+    out.write_text(text[:a] + "-- Encore Pokémon (generated) --\n" + "\n".join(lines) + "\n" + text[b:])
 
 
 def digital_readme(sps):

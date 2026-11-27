@@ -1,0 +1,50 @@
+{
+ "species": "cobbleeffort:melodroid",
+ "order": 0,
+ "variations": [
+  {
+   "aspects": [],
+   "poser": "cobbleeffort:melodroid",
+   "model": "cobbleeffort:melodroid.geo",
+   "texture": "cobbleeffort:textures/pokemon/3249_melodroid/melodroid.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3249_melodroid/melodroid_glow_0.png",
+       "cobbleeffort:textures/pokemon/3249_melodroid/melodroid_glow_1.png",
+       "cobbleeffort:textures/pokemon/3249_melodroid/melodroid_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3249_melodroid/melodroid_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3249_melodroid/melodroid_shiny_glow_0.png",
+       "cobbleeffort:textures/pokemon/3249_melodroid/melodroid_shiny_glow_1.png",
+       "cobbleeffort:textures/pokemon/3249_melodroid/melodroid_shiny_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  }
+ ]
+}

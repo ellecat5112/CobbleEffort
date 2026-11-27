@@ -151,6 +151,7 @@ def main():
     ap.add_argument("--kanto")
     ap.add_argument("--fusion")
     ap.add_argument("--digital")
+    ap.add_argument("--encore")
     ap.add_argument("--readme", action="append", default=[], help="Mod=path (README/LICENSE files to include)")
     ap.add_argument("--limit", type=float, default=19.5)
     ap.add_argument("--loader", default="Fabric")
@@ -169,7 +170,8 @@ def main():
     licences = {"core": core_licence}
     mods = {"CobbleEffort": [("CobbleEffort (core)", core_path)]}
     for key, label in (("distortion", "CobbleEffort: Distortion"), ("kanto", "CobbleEffort: Kanto"),
-                       ("fusion", "CobbleEffort: Fusion"), ("digital", "CobbleEffort: Digital")):
+                       ("fusion", "CobbleEffort: Fusion"), ("digital", "CobbleEffort: Digital"),
+                       ("encore", "CobbleEffort: Encore")):
         src = getattr(a, key)
         if not src:
             continue
@@ -244,7 +246,8 @@ def main():
     lines += ["",
               "Unzip them all and put every .jar in your mods folder (and on the server). CobbleEffort is the core jar",
               "plus its texture jars: install all of them together (a missing texture jar shows some cosmetics with",
-              "Minecraft's missing texture). Distortion, Kanto, Fusion and Digital are add-ons; Kanto needs Distortion.",
+              "Minecraft's missing texture). Distortion, Kanto, Fusion, Digital and Encore are add-ons; Kanto and",
+              "Encore need Distortion (Encore's Music type and jukebox evolutions live there).",
               "",
               f"Also needed (download separately): {a.loader} Loader" + (", Fabric API" if a.loader == "Fabric" else "") +
               ", Cobblemon 1.8.4, Architectury API; for Distortion and Kanto also Mega Showdown 1.3.3+ and Accessories.",

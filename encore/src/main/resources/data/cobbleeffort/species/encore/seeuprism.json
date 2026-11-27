@@ -1,0 +1,203 @@
+{
+ "implemented": true,
+ "nationalPokedexNumber": 3269,
+ "name": "Seeuprism",
+ "primaryType": "music",
+ "secondaryType": "crystal",
+ "maleRatio": -1,
+ "height": 15,
+ "weight": 450,
+ "pokedex": [
+  "cobbleeffort.species.seeuprism.desc"
+ ],
+ "labels": [
+  "cobbleeffort",
+  "custom",
+  "encore",
+  "paradox"
+ ],
+ "aspects": [],
+ "abilities": [
+  "vocalsynth",
+  "prismarmor",
+  "h:punkrock"
+ ],
+ "eggGroups": [
+  "undiscovered"
+ ],
+ "baseStats": {
+  "hp": 80,
+  "attack": 60,
+  "defence": 110,
+  "special_attack": 105,
+  "special_defence": 110,
+  "speed": 60
+ },
+ "evYield": {
+  "hp": 0,
+  "attack": 0,
+  "defence": 0,
+  "special_attack": 2,
+  "special_defence": 0,
+  "speed": 0
+ },
+ "baseExperienceYield": 175,
+ "experienceGroup": "medium_fast",
+ "catchRate": 45,
+ "eggCycles": 20,
+ "baseFriendship": 70,
+ "shoulderMountable": false,
+ "baseScale": 0.727,
+ "hitbox": {
+  "width": 0.9,
+  "height": 1.875,
+  "fixed": false
+ },
+ "behaviour": {
+  "resting": {
+   "canSleep": true,
+   "willSleepOnBed": true,
+   "times": [
+    "day"
+   ],
+   "drowsyChance": 0.0014,
+   "rouseChance": 0.0042
+  },
+  "moving": {
+   "walk": {
+    "walkSpeed": 0.3
+   },
+   "swim": {
+    "avoidsWater": true,
+    "canSwimInWater": false
+   }
+  },
+  "combat": {
+   "willDefendOwner": true,
+   "willDefendSelf": true
+  }
+ },
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:note_block",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:amethyst_shard",
+    "percentage": 6.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:seeu/i_fantasy"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.evolves\", \"with\": [\"Seeuprism\"], \"color\": \"light_purple\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794958,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "seeu/i_fantasy"
+     }
+    },
+    "percentage": 3.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:seeu/i_nightmare"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794959,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "seeu/i_nightmare"
+     }
+    },
+    "percentage": 3.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:seeu/asteroid"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794960,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "seeu/asteroid"
+     }
+    },
+    "percentage": 3.0
+   }
+  ]
+ },
+ "moves": [
+  "1:ifantasy",
+  "1:hum",
+  "1:sing",
+  "1:round",
+  "1:growl",
+  "8:disarmingvoice",
+  "14:echoedvoice",
+  "20:shardvolley",
+  "26:vocalburst",
+  "32:prismbeam",
+  "38:harmonize",
+  "44:glassguard",
+  "50:hypervoice",
+  "56:refraction",
+  "62:crescendo",
+  "68:crystalcrash",
+  "tm:protect",
+  "tm:rest",
+  "tm:substitute",
+  "tm:facade",
+  "tm:sleeptalk",
+  "tm:snore",
+  "tm:endure",
+  "tm:terablast",
+  "tm:round",
+  "tm:toxic",
+  "tm:hypervoice",
+  "tm:sing",
+  "tm:perishsong",
+  "tm:snarl",
+  "tm:uproar",
+  "tm:echoedvoice",
+  "tm:disarmingvoice",
+  "tm:helpinghand",
+  "tm:encore",
+  "tm:metronome",
+  "tm:boomburst",
+  "tm:gigaimpact",
+  "tm:hyperbeam",
+  "tm:calmmind",
+  "tm:charm",
+  "tm:taunt",
+  "tm:psychup",
+  "tm:batonpass",
+  "tm:lightscreen",
+  "tm:reflect",
+  "tm:powergem",
+  "tm:stealthrock",
+  "tm:flashcannon"
+ ],
+ "preEvolution": "cobbleeffort:melodroid"
+}

@@ -1,0 +1,205 @@
+{
+ "implemented": true,
+ "nationalPokedexNumber": 3263,
+ "name": "Gakudrake",
+ "primaryType": "music",
+ "secondaryType": "dragon",
+ "maleRatio": -1,
+ "height": 15,
+ "weight": 450,
+ "pokedex": [
+  "cobbleeffort.species.gakudrake.desc"
+ ],
+ "labels": [
+  "cobbleeffort",
+  "custom",
+  "encore",
+  "paradox"
+ ],
+ "aspects": [],
+ "abilities": [
+  "vocalsynth",
+  "roughskin",
+  "h:punkrock"
+ ],
+ "eggGroups": [
+  "undiscovered"
+ ],
+ "baseStats": {
+  "hp": 80,
+  "attack": 120,
+  "defence": 85,
+  "special_attack": 90,
+  "special_defence": 70,
+  "speed": 80
+ },
+ "evYield": {
+  "hp": 0,
+  "attack": 2,
+  "defence": 0,
+  "special_attack": 0,
+  "special_defence": 0,
+  "speed": 0
+ },
+ "baseExperienceYield": 175,
+ "experienceGroup": "medium_fast",
+ "catchRate": 45,
+ "eggCycles": 20,
+ "baseFriendship": 70,
+ "shoulderMountable": false,
+ "baseScale": 0.824,
+ "hitbox": {
+  "width": 0.9,
+  "height": 1.875,
+  "fixed": false
+ },
+ "behaviour": {
+  "resting": {
+   "canSleep": true,
+   "willSleepOnBed": true,
+   "times": [
+    "day"
+   ],
+   "drowsyChance": 0.0014,
+   "rouseChance": 0.0042
+  },
+  "moving": {
+   "walk": {
+    "walkSpeed": 0.3
+   },
+   "swim": {
+    "avoidsWater": true,
+    "canSwimInWater": false
+   }
+  },
+  "combat": {
+   "willDefendOwner": true,
+   "willDefendSelf": true
+  }
+ },
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:note_block",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "cobblemon:dragon_fang",
+    "percentage": 6.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:gakupo/dancing_samurai"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.evolves\", \"with\": [\"Gakudrake\"], \"color\": \"light_purple\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794940,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "gakupo/dancing_samurai"
+     }
+    },
+    "percentage": 3.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:gakupo/bushido_romantika"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794941,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "gakupo/bushido_romantika"
+     }
+    },
+    "percentage": 3.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:gakupo/episode_0"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794942,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "gakupo/episode_0"
+     }
+    },
+    "percentage": 3.0
+   }
+  ]
+ },
+ "moves": [
+  "1:dancingsamurai",
+  "1:hum",
+  "1:sing",
+  "1:round",
+  "1:growl",
+  "8:disarmingvoice",
+  "14:echoedvoice",
+  "20:dragonbreath",
+  "26:vocalburst",
+  "32:dragontail",
+  "38:harmonize",
+  "44:dragonclaw",
+  "50:hypervoice",
+  "56:dragondance",
+  "62:crescendo",
+  "68:outrage",
+  "tm:protect",
+  "tm:rest",
+  "tm:substitute",
+  "tm:facade",
+  "tm:sleeptalk",
+  "tm:snore",
+  "tm:endure",
+  "tm:terablast",
+  "tm:round",
+  "tm:toxic",
+  "tm:hypervoice",
+  "tm:sing",
+  "tm:perishsong",
+  "tm:snarl",
+  "tm:uproar",
+  "tm:echoedvoice",
+  "tm:disarmingvoice",
+  "tm:helpinghand",
+  "tm:encore",
+  "tm:metronome",
+  "tm:boomburst",
+  "tm:gigaimpact",
+  "tm:hyperbeam",
+  "tm:calmmind",
+  "tm:charm",
+  "tm:taunt",
+  "tm:psychup",
+  "tm:batonpass",
+  "tm:lightscreen",
+  "tm:reflect",
+  "tm:dragonclaw",
+  "tm:dragonpulse",
+  "tm:outrage",
+  "tm:dragondance",
+  "tm:breakingswipe"
+ ],
+ "preEvolution": "cobbleeffort:melodroid"
+}

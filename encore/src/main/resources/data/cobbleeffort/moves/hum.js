@@ -1,0 +1,1 @@
+Object.assign({}, Dex.data.Moves["disarmingvoice"], {"num": -5001, "name": "Hum", "type": "Music", "category": "Special", "basePower": 40, "accuracy": true, "pp": 30, "desc": "This move does not check accuracy. Hits foes. Sound move.", "shortDesc": "Never misses.", "isNonstandard": null, "zMove": {"basePower": 140}, "maxMove": {"basePower": 130}})

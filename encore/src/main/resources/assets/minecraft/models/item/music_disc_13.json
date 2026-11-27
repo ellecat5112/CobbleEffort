@@ -1,0 +1,374 @@
+{
+ "parent": "minecraft:item/template_music_disc",
+ "textures": {
+  "layer0": "minecraft:item/music_disc_13"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 794901
+   },
+   "model": "cobbleeffort_encore:item/disc/miku_world_is_mine"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794902
+   },
+   "model": "cobbleeffort_encore:item/disc/miku_senbonzakura"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794903
+   },
+   "model": "cobbleeffort_encore:item/disc/miku_melt"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794904
+   },
+   "model": "cobbleeffort_encore:item/disc/teto_override"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794905
+   },
+   "model": "cobbleeffort_encore:item/disc/teto_fukkireta"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794906
+   },
+   "model": "cobbleeffort_encore:item/disc/teto_kasane_territory"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794907
+   },
+   "model": "cobbleeffort_encore:item/disc/neru_gocha_gocha_urusee"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794908
+   },
+   "model": "cobbleeffort_encore:item/disc/neru_tsumanne"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794909
+   },
+   "model": "cobbleeffort_encore:item/disc/neru_ok_green_is_the_enemy"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794910
+   },
+   "model": "cobbleeffort_encore:item/disc/kaito_snowman"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794911
+   },
+   "model": "cobbleeffort_encore:item/disc/kaito_thousand_year_solo"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794912
+   },
+   "model": "cobbleeffort_encore:item/disc/kaito_cantarella"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794913
+   },
+   "model": "cobbleeffort_encore:item/disc/rin_meltdown"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794914
+   },
+   "model": "cobbleeffort_encore:item/disc/rin_kokoro"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794915
+   },
+   "model": "cobbleeffort_encore:item/disc/rin_daughter_of_evil"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794916
+   },
+   "model": "cobbleeffort_encore:item/disc/len_paradichlorobenzene"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794917
+   },
+   "model": "cobbleeffort_encore:item/disc/len_butterfly_on_your_right_shoulder"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794918
+   },
+   "model": "cobbleeffort_encore:item/disc/len_servant_of_evil"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794919
+   },
+   "model": "cobbleeffort_encore:item/disc/luka_double_lariat"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794920
+   },
+   "model": "cobbleeffort_encore:item/disc/luka_just_be_friends"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794921
+   },
+   "model": "cobbleeffort_encore:item/disc/luka_luka_luka_night_fever"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794922
+   },
+   "model": "cobbleeffort_encore:item/disc/meiko_evil_food_eater_conchita"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794923
+   },
+   "model": "cobbleeffort_encore:item/disc/meiko_jitterbug"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794924
+   },
+   "model": "cobbleeffort_encore:item/disc/meiko_moonlight_children"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794925
+   },
+   "model": "cobbleeffort_encore:item/disc/flower_goodbye_declaration"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794926
+   },
+   "model": "cobbleeffort_encore:item/disc/flower_its_just_life"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794927
+   },
+   "model": "cobbleeffort_encore:item/disc/flower_baba_yaga"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794928
+   },
+   "model": "cobbleeffort_encore:item/disc/gumi_echo"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794929
+   },
+   "model": "cobbleeffort_encore:item/disc/gumi_mozaik_role"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794930
+   },
+   "model": "cobbleeffort_encore:item/disc/gumi_matryoshka"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794931
+   },
+   "model": "cobbleeffort_encore:item/disc/akari_kyofuu_all_back"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794932
+   },
+   "model": "cobbleeffort_encore:item/disc/akari_lollipop_to_yobanaide"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794933
+   },
+   "model": "cobbleeffort_encore:item/disc/akari_quiet_room"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794934
+   },
+   "model": "cobbleeffort_encore:item/disc/yukari_tsukitabi"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794935
+   },
+   "model": "cobbleeffort_encore:item/disc/yukari_getsudatsu_sensation"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794936
+   },
+   "model": "cobbleeffort_encore:item/disc/yukari_datura_and_apple"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794937
+   },
+   "model": "cobbleeffort_encore:item/disc/ia_kagerou_days"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794938
+   },
+   "model": "cobbleeffort_encore:item/disc/ia_lost_time_memory"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794939
+   },
+   "model": "cobbleeffort_encore:item/disc/ia_outer_science"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794940
+   },
+   "model": "cobbleeffort_encore:item/disc/gakupo_dancing_samurai"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794941
+   },
+   "model": "cobbleeffort_encore:item/disc/gakupo_bushido_romantika"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794942
+   },
+   "model": "cobbleeffort_encore:item/disc/gakupo_episode_0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794943
+   },
+   "model": "cobbleeffort_encore:item/disc/mayu_lies_and_plushies"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794944
+   },
+   "model": "cobbleeffort_encore:item/disc/mayu_i_just_love_you"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794945
+   },
+   "model": "cobbleeffort_encore:item/disc/mayu_escape_from_dystopia"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794946
+   },
+   "model": "cobbleeffort_encore:item/disc/zunko_ai_no_princess"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794947
+   },
+   "model": "cobbleeffort_encore:item/disc/zunko_green_white"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794948
+   },
+   "model": "cobbleeffort_encore:item/disc/zunko_zoom_down_cafe"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794949
+   },
+   "model": "cobbleeffort_encore:item/disc/lily_collapsing_dystopia"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794950
+   },
+   "model": "cobbleeffort_encore:item/disc/lily_lying_and_lying"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794951
+   },
+   "model": "cobbleeffort_encore:item/disc/lily_feel"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794952
+   },
+   "model": "cobbleeffort_encore:item/disc/kafu_kyu_kurarin"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794953
+   },
+   "model": "cobbleeffort_encore:item/disc/kafu_night_rule"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794954
+   },
+   "model": "cobbleeffort_encore:item/disc/kafu_social_distance"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794955
+   },
+   "model": "cobbleeffort_encore:item/disc/fukase_dead_end_street"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794956
+   },
+   "model": "cobbleeffort_encore:item/disc/fukase_hold_fire"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794957
+   },
+   "model": "cobbleeffort_encore:item/disc/fukase_a_happy_ending_nobody_knows"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794958
+   },
+   "model": "cobbleeffort_encore:item/disc/seeu_i_fantasy"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794959
+   },
+   "model": "cobbleeffort_encore:item/disc/seeu_i_nightmare"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794960
+   },
+   "model": "cobbleeffort_encore:item/disc/seeu_asteroid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 794961
+   },
+   "model": "cobbleeffort_encore:item/disc/secret_inner_peace"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "species": "cobbleeffort:tetoblaze",
+ "order": 0,
+ "variations": [
+  {
+   "aspects": [],
+   "poser": "cobbleeffort:tetoblaze",
+   "model": "cobbleeffort:tetoblaze.geo",
+   "texture": "cobbleeffort:textures/pokemon/3251_tetoblaze/tetoblaze.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3251_tetoblaze/tetoblaze_glow_0.png",
+       "cobbleeffort:textures/pokemon/3251_tetoblaze/tetoblaze_glow_1.png",
+       "cobbleeffort:textures/pokemon/3251_tetoblaze/tetoblaze_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3251_tetoblaze/tetoblaze_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3251_tetoblaze/tetoblaze_shiny_glow_0.png",
+       "cobbleeffort:textures/pokemon/3251_tetoblaze/tetoblaze_shiny_glow_1.png",
+       "cobbleeffort:textures/pokemon/3251_tetoblaze/tetoblaze_shiny_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  }
+ ]
+}

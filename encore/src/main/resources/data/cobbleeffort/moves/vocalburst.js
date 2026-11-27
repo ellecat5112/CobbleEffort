@@ -1,0 +1,1 @@
+Object.assign({}, Dex.data.Moves["hypervoice"], {"num": -5002, "name": "Vocal Burst", "type": "Music", "category": "Special", "basePower": 90, "accuracy": 100, "pp": 10, "target": "normal", "desc": "No additional effect. Sound move.", "shortDesc": "No additional effect.", "isNonstandard": null, "zMove": {"basePower": 140}, "maxMove": {"basePower": 130}})

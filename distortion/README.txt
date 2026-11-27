@@ -271,12 +271,25 @@ GAME RULES AND COMMANDS (0.16.0)
   /distortion purify <player> <slot>: undo it (as the DNA Purifier does).
   /distortion distort|revert <player> <slot>: its Distorted form outside battle (Pokemon that have one).
   /distortion rules (anyone). Also /distortion align <shadow|crystal> <pokemon> (a test that gives nothing).
+  /distortion encore <pos> (ops): which Encore song a singer standing there would hear (and the aspect it gives).
+
+THE MUSIC TYPE (0.17.0)
+  A third new type, for the singers of CobbleEffort: Encore (a separate add-on that needs this one): Music attacks
+  hit Ghost, Psychic, Dragon and Crystal for 2x and Steel, Rock and Music for 0.5x; Music Pokemon are weak to Dark,
+  Ground and Steel and resist Normal, Fairy, Fighting and Music. Distortion also listens to jukeboxes for Encore: a
+  sent-out Pokemon labelled encore_singer (Melodroid) within 20 blocks of a jukebox playing one of Encore's songs
+  takes the aspect encore_<voice>_<song>, which its evolutions ask for.
 
 INSTALL
   Unzip and put ONE jar in your mods folder: the -fabric jar on Fabric, the -neoforge jar on NeoForge.
   Needs: Cobblemon 1.8.4+, Mega Showdown 1.3.3+, Accessories, Architectury API. Install it on the server too.
 
 PLEASE TEST AND REPORT
+  0.17.0: the Music type and jukebox evolutions, for CobbleEffort: Encore (a separate data add-on: its singers and
+  discs). Does Music show its icon (pink, two notes) in the summary, PC and battle? Music moves: 2x on Ghost,
+  Psychic, Dragon and Crystal, 0.5x on Steel, Rock and Music; a Music Pokemon takes 2x from Dark, Ground and Steel.
+  With Encore: send out a Melodroid near a jukebox playing an Encore disc (within 20 blocks): a chat message
+  ("Melodroid resonates with ...") and music notes, then the Evolve button (evolution song only).
   0.14.0: the Shadow and Crystal types. Craft a Shadow Heart and a Prism Crystal and use them on Pokemon you've
   sent out. Do the looks show (violet + aura; see-through glass + sparkles), and in the summary, PC and battle? Do
   the type icons show? In battle: Shadow moves 2x on everything else (a Ghost too), resisted by another Shadow

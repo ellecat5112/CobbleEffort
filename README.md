@@ -2200,6 +2200,48 @@ level 16, Nidorino with a Moon Stone. Shiny: midnight blue with azure plates and
 
 ![The CobbleEffort Nidoran♂, Nidorino and Nidoking (top) and their shinies](docs/regional_nidoran.png)
 
+## CobbleEffort: Encore (singers and music discs)
+
+**CobbleEffort: Encore** (`encore/`, its own zip; needs CobbleEffort: Distortion 0.17.0+, which adds the **Music** type
+and listens to jukeboxes) adds **Melodroid** (#3249, Music), a plain grey singing robot born when Meloetta's song
+echoed through a paradox rift into a scrapped machine. Send it out within **20 blocks of a jukebox playing an Encore
+disc** and it resonates with the song; on its evolution song, Cobblemon offers the evolution. It has one evolution
+per type, Music + that type, each inspired by a singing-synthesizer voice, with a signature move named after that
+voice's song (Vocal Synth: its sound moves take its other type; or a type ability; hidden Punk Rock):
+
+| # | Singer | Types | Inspired by | Evolution song / signature move |
+|---|---|---|---|---|
+| 3250 | Mikumarine | Music/Water | Hatsune Miku | World is Mine |
+| 3251 | Tetoblaze | Music/Fire | Kasane Teto | Override |
+| 3252 | Neruvolt | Music/Electric | Akita Neru | Gocha Gocha Urusee! |
+| 3253 | Kaitofrost | Music/Ice | KAITO | Snowman |
+| 3254 | Rintanium | Music/Steel | Kagamine Rin | Meltdown |
+| 3255 | Lensect | Music/Bug | Kagamine Len | Paradichlorobenzene |
+| 3256 | Lukariat | Music/Fighting | Megurine Luka | Double Lariat |
+| 3257 | Meitoxin | Music/Poison | MEIKO | Evil Food Eater Conchita |
+| 3258 | Vflorette | Music/Grass | v flower | Goodbye Declaration |
+| 3259 | Gumiquake | Music/Ground | GUMI | Echo |
+| 3260 | Akarigust | Music/Flying | Kizuna Akari | Kyofuu All Back |
+| 3261 | Yukarimoon | Music/Psychic | Yuzuki Yukari | Tsukitabi |
+| 3262 | Spectria | Music/Ghost | IA | Kagerou Days |
+| 3263 | Gakudrake | Music/Dragon | Kamui Gakupo | Dancing Samurai |
+| 3264 | Mayumare | Music/Dark | MAYU | Lies and Plushies |
+| 3265 | Zunkotune | Music/Normal | Tohoku Zunko | Ai no Princess |
+| 3266 | Lilyrock | Music/Rock | Lily | Collapsing Dystopia |
+| 3267 | Kafairy | Music/Fairy | KAFU | Kyu-kurarin |
+| 3268 | Fukashade | Music/Shadow | Fukase | Dead End Street |
+| 3269 | Seeuprism | Music/Crystal | SeeU | I=Fantasy |
+| 3270 | ??? | ??? | a secret | a secret disc |
+
+**61 music discs**: three songs per voice (the first is its evolution song) and one secret disc. A stonecutter turns
+any music disc into any Encore disc; singers drop their own discs; Melodroid very rarely drops the secret one. The
+discs play **original stand-in tunes** composed by a program in each song's style (no real recordings are included);
+the README explains how to put songs you own in with a resource pack. Music moves: Hum, Vocal Burst, Crescendo,
+Beat Drop, Harmonize, Autotune. Music hits Ghost, Psychic, Dragon and Crystal for 2x and Steel, Rock and Music for
+0.5x; Music Pokémon are weak to Dark, Ground and Steel and resist Normal, Fairy, Fighting and Music.
+
+![The Encore singers](docs/encore.png)
+
 ## Digimon crossover (with CobbleEffort: Digital)
 
 **Since CobbleEffort 0.97.0 the Digimon live in the CobbleEffort: Digital add-on** (same ids, so caught Digimon are

@@ -54,15 +54,15 @@ public final class AlignmentLook {
 
     // --- icons ------------------------------------------------------------------------------------------------------
     public static boolean ours(ElementalType type) {
-        return type == Alignment.SHADOW || type == Alignment.CRYSTAL;
+        return type == Alignment.SHADOW || type == Alignment.CRYSTAL || type == Alignment.MUSIC;
     }
 
     /** One type icon, `size` px square, at (x, y) in the current pose; any type, ours or Cobblemon's. */
     public static void icon(PoseStack pose, ElementalType type, float x, float y, int size, boolean small, float alpha) {
         boolean own = ours(type);
         ResourceLocation tex = own ? (small ? ICONS_SMALL : ICONS) : (small ? TYPES_SMALL : TYPES);
-        int index = own ? (type == Alignment.SHADOW ? 0 : 1) : type.getTextureXMultiplier();
-        int sheetW = (own ? 2 : 18) * size;
+        int index = own ? (type == Alignment.SHADOW ? 0 : type == Alignment.CRYSTAL ? 1 : 2) : type.getTextureXMultiplier();
+        int sheetW = (own ? 3 : 18) * size;
         float u0 = (float) (index * size) / sheetW, u1 = (float) ((index + 1) * size) / sheetW;
         RenderSystem.setShader(GameRenderer::getPositionTexShader);
         RenderSystem.setShaderTexture(0, tex);

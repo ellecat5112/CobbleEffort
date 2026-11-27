@@ -1,0 +1,204 @@
+{
+ "implemented": true,
+ "nationalPokedexNumber": 3265,
+ "name": "Zunkotune",
+ "primaryType": "music",
+ "secondaryType": "normal",
+ "maleRatio": -1,
+ "height": 15,
+ "weight": 450,
+ "pokedex": [
+  "cobbleeffort.species.zunkotune.desc"
+ ],
+ "labels": [
+  "cobbleeffort",
+  "custom",
+  "encore",
+  "paradox"
+ ],
+ "aspects": [],
+ "abilities": [
+  "vocalsynth",
+  "scrappy",
+  "h:punkrock"
+ ],
+ "eggGroups": [
+  "undiscovered"
+ ],
+ "baseStats": {
+  "hp": 110,
+  "attack": 85,
+  "defence": 85,
+  "special_attack": 85,
+  "special_defence": 85,
+  "speed": 75
+ },
+ "evYield": {
+  "hp": 0,
+  "attack": 0,
+  "defence": 0,
+  "special_attack": 2,
+  "special_defence": 0,
+  "speed": 0
+ },
+ "baseExperienceYield": 175,
+ "experienceGroup": "medium_fast",
+ "catchRate": 45,
+ "eggCycles": 20,
+ "baseFriendship": 70,
+ "shoulderMountable": false,
+ "baseScale": 0.774,
+ "hitbox": {
+  "width": 0.9,
+  "height": 1.875,
+  "fixed": false
+ },
+ "behaviour": {
+  "resting": {
+   "canSleep": true,
+   "willSleepOnBed": true,
+   "times": [
+    "day"
+   ],
+   "drowsyChance": 0.0014,
+   "rouseChance": 0.0042
+  },
+  "moving": {
+   "walk": {
+    "walkSpeed": 0.3
+   },
+   "swim": {
+    "avoidsWater": true,
+    "canSwimInWater": false
+   }
+  },
+  "combat": {
+   "willDefendOwner": true,
+   "willDefendSelf": true
+  }
+ },
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:note_block",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "cobblemon:silk_scarf",
+    "percentage": 6.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:zunko/ai_no_princess"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.evolves\", \"with\": [\"Zunkotune\"], \"color\": \"light_purple\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794946,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "zunko/ai_no_princess"
+     }
+    },
+    "percentage": 3.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:zunko/green_white"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794947,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "zunko/green_white"
+     }
+    },
+    "percentage": 3.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:zunko/zoom_down_cafe"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794948,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "zunko/zoom_down_cafe"
+     }
+    },
+    "percentage": 3.0
+   }
+  ]
+ },
+ "moves": [
+  "1:ainoprincess",
+  "1:hum",
+  "1:sing",
+  "1:round",
+  "1:growl",
+  "8:disarmingvoice",
+  "14:echoedvoice",
+  "20:quickattack",
+  "26:vocalburst",
+  "32:swift",
+  "38:harmonize",
+  "44:bodyslam",
+  "50:hypervoice",
+  "56:uproar",
+  "62:crescendo",
+  "68:boomburst",
+  "tm:protect",
+  "tm:rest",
+  "tm:substitute",
+  "tm:facade",
+  "tm:sleeptalk",
+  "tm:snore",
+  "tm:endure",
+  "tm:terablast",
+  "tm:round",
+  "tm:toxic",
+  "tm:hypervoice",
+  "tm:sing",
+  "tm:perishsong",
+  "tm:snarl",
+  "tm:uproar",
+  "tm:echoedvoice",
+  "tm:disarmingvoice",
+  "tm:helpinghand",
+  "tm:encore",
+  "tm:metronome",
+  "tm:boomburst",
+  "tm:gigaimpact",
+  "tm:hyperbeam",
+  "tm:calmmind",
+  "tm:charm",
+  "tm:taunt",
+  "tm:psychup",
+  "tm:batonpass",
+  "tm:lightscreen",
+  "tm:reflect",
+  "tm:bodyslam",
+  "tm:swift",
+  "tm:doubleedge",
+  "tm:workup"
+ ],
+ "preEvolution": "cobbleeffort:melodroid"
+}

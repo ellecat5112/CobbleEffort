@@ -1,0 +1,1 @@
+Object.assign({}, Dex.data.Moves["calmmind"], {"num": -5005, "name": "Harmonize", "type": "Music", "category": "Status", "pp": 20, "desc": "Raises the user's Special Attack and Special Defense by 1.", "shortDesc": "Raises the user's Sp. Atk and Sp. Def by 1.", "isNonstandard": null, "zMove": {"basePower": 140}, "maxMove": {"basePower": 130}})

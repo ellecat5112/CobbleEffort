@@ -1,0 +1,1 @@
+Object.assign({}, Dex.data.Moves["workup"], {"num": -5006, "name": "Autotune", "type": "Music", "category": "Status", "pp": 20, "boosts": {"spa": 1, "accuracy": 1}, "desc": "Raises the user's Special Attack and accuracy by 1.", "shortDesc": "Raises the user's Sp. Atk and accuracy by 1.", "isNonstandard": null, "zMove": {"basePower": 140}, "maxMove": {"basePower": 130}})

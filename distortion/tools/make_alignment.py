@@ -8,7 +8,7 @@ Onix's: a glassy, see-through body that refracts special attacks (3/4 damage), w
 
 Writes: the moves (Cobblemon datapack moves, data/<mod>/moves/<id>.js), the global species features (flags
 `shadow_pokemon` and `crystal_pokemon` on every species), the two items' textures, models and recipes, the type icons
-(assets/<mod>/textures/gui/alignment_types.png: Shadow then Crystal at 36 px, alignment_types_small.png at 18 px) and
+(assets/<mod>/textures/gui/alignment_types.png: Shadow, Crystal, Music at 36 px, alignment_types_small.png at 18 px) and
 the English names (merged into en_us.json). The battle engine side is data/<mod>/distortion/alignment_engine.js.
 Run alone or from make_assets.py.
 """
@@ -152,6 +152,8 @@ LANG = {
     "gamerule.distortionCrystalChance": "Wild Crystal Pokémon: 1 in this many cave spawns (0 = never)",
     "cobblemon.type.shadow": "Shadow",
     "cobblemon.type.crystal": "Crystal",
+    "cobblemon.type.music": "Music",
+    f"{MOD}.encore.resonates": "♪ %s resonates with \"%s\"!",
     f"item.{MOD}.shadow_heart": "Shadow Heart",
     f"item.{MOD}.shadow_heart.tooltip": "Use it on one of your Pokémon (sent out) to close its heart: it becomes its Shadow counterpart, Shadow-type, with Shadow moves. The DNA Purifier opens its heart again.",
     f"item.{MOD}.prism_crystal": "Prism Crystal",
@@ -185,6 +187,7 @@ def write_json(path: Path, obj):
 # --- art ---------------------------------------------------------------------------------------------------------------
 SHADOW_RGB = ((58, 30, 84), (150, 70, 200), (236, 200, 255))     # dark, mid, light
 CRYSTAL_RGB = ((60, 150, 190), (150, 230, 245), (250, 255, 255))
+MUSIC_RGB = ((106, 30, 90), (240, 90, 174), (255, 240, 250))
 
 
 def _ss(draw_fn, size, scale=4):
@@ -213,14 +216,26 @@ def _crystal_symbol(d, s, col):
     d.polygon([(cx - w * 0.55, top), (cx + w * 0.55, top), (cx + w, mid), (cx, bot), (cx - w, mid)], fill=col)
 
 
+def _music_symbol(d, s, col):
+    """Two beamed eighth notes (Music, CobbleEffort: Encore's type)."""
+    r = s * 0.11
+    for cx, cy in ((s * 0.36, s * 0.68), (s * 0.66, s * 0.62)):
+        d.ellipse((cx - 1.25 * r, cy - r, cx + 1.25 * r, cy + r), fill=col)
+        d.rectangle((cx + 0.95 * r, cy - s * 0.38, cx + 0.95 * r + s * 0.07, cy), fill=col)
+    x0, x1 = s * 0.36 + 0.95 * r, s * 0.66 + 0.95 * r + s * 0.07
+    d.polygon([(x0, s * 0.30), (x1, s * 0.24), (x1, s * 0.33), (x0, s * 0.39)], fill=col)
+
+
 def _icon(size, kind):
-    dark, mid, light = SHADOW_RGB if kind == "shadow" else CRYSTAL_RGB
+    dark, mid, light = {"shadow": SHADOW_RGB, "crystal": CRYSTAL_RGB, "music": MUSIC_RGB}[kind]
 
     def draw(d, s):
         d.ellipse((0, 0, s - 1, s - 1), fill=dark + (255,))
         d.ellipse((s * 0.07, s * 0.07, s * 0.93, s * 0.93), fill=mid + (255,))
         if kind == "shadow":
             _shadow_symbol(d, s, light + (255,))
+        elif kind == "music":
+            _music_symbol(d, s, light + (255,))
         else:
             _crystal_symbol(d, s, light + (255,))
             cx, cy = s / 2, s / 2                                       # facet lines
@@ -231,9 +246,10 @@ def _icon(size, kind):
 
 def icons():
     for size, name in ((36, "alignment_types.png"), (18, "alignment_types_small.png")):
-        sheet = Image.new("RGBA", (size * 2, size), (0, 0, 0, 0))
+        sheet = Image.new("RGBA", (size * 3, size), (0, 0, 0, 0))
         sheet.paste(_icon(size, "shadow"), (0, 0))
         sheet.paste(_icon(size, "crystal"), (size, 0))
+        sheet.paste(_icon(size, "music"), (size * 2, 0))
         p = A / "textures" / "gui" / name
         p.parent.mkdir(parents=True, exist_ok=True)
         sheet.save(p, optimize=True)
@@ -321,4 +337,4 @@ def build():
 
 if __name__ == "__main__":
     build()
-    print(f"{len(MOVES)} moves, 2 items, 2 type icons")
+    print(f"{len(MOVES)} moves, 2 items, 3 type icons")

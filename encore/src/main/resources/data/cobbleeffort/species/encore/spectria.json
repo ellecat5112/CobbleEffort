@@ -1,0 +1,209 @@
+{
+ "implemented": true,
+ "nationalPokedexNumber": 3262,
+ "name": "Spectria",
+ "primaryType": "music",
+ "secondaryType": "ghost",
+ "maleRatio": -1,
+ "height": 15,
+ "weight": 450,
+ "pokedex": [
+  "cobbleeffort.species.spectria.desc"
+ ],
+ "labels": [
+  "cobbleeffort",
+  "custom",
+  "encore",
+  "paradox"
+ ],
+ "aspects": [],
+ "abilities": [
+  "vocalsynth",
+  "cursedbody",
+  "h:punkrock"
+ ],
+ "eggGroups": [
+  "undiscovered"
+ ],
+ "baseStats": {
+  "hp": 65,
+  "attack": 60,
+  "defence": 80,
+  "special_attack": 120,
+  "special_defence": 100,
+  "speed": 100
+ },
+ "evYield": {
+  "hp": 0,
+  "attack": 0,
+  "defence": 0,
+  "special_attack": 2,
+  "special_defence": 0,
+  "speed": 0
+ },
+ "baseExperienceYield": 175,
+ "experienceGroup": "medium_fast",
+ "catchRate": 45,
+ "eggCycles": 20,
+ "baseFriendship": 70,
+ "shoulderMountable": false,
+ "baseScale": 0.8,
+ "hitbox": {
+  "width": 0.9,
+  "height": 1.75,
+  "fixed": false
+ },
+ "behaviour": {
+  "resting": {
+   "canSleep": true,
+   "willSleepOnBed": true,
+   "times": [
+    "day"
+   ],
+   "drowsyChance": 0.0014,
+   "rouseChance": 0.0042
+  },
+  "moving": {
+   "walk": {
+    "walkSpeed": 0.3
+   },
+   "swim": {
+    "avoidsWater": true,
+    "canSwimInWater": false
+   },
+   "fly": {
+    "canFly": true,
+    "flySpeedHorizontal": "0.4"
+   }
+  },
+  "combat": {
+   "willDefendOwner": true,
+   "willDefendSelf": true
+  }
+ },
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:note_block",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "cobblemon:spell_tag",
+    "percentage": 6.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:ia/kagerou_days"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.evolves\", \"with\": [\"Spectria\"], \"color\": \"light_purple\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794937,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "ia/kagerou_days"
+     }
+    },
+    "percentage": 3.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:ia/lost_time_memory"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794938,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "ia/lost_time_memory"
+     }
+    },
+    "percentage": 3.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:ia/outer_science"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794939,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "ia/outer_science"
+     }
+    },
+    "percentage": 3.0
+   }
+  ]
+ },
+ "moves": [
+  "1:kageroudays",
+  "1:hum",
+  "1:sing",
+  "1:round",
+  "1:growl",
+  "8:disarmingvoice",
+  "14:echoedvoice",
+  "20:astonish",
+  "26:vocalburst",
+  "32:hex",
+  "38:harmonize",
+  "44:nightshade",
+  "50:hypervoice",
+  "56:shadowball",
+  "62:crescendo",
+  "68:phantomforce",
+  "tm:protect",
+  "tm:rest",
+  "tm:substitute",
+  "tm:facade",
+  "tm:sleeptalk",
+  "tm:snore",
+  "tm:endure",
+  "tm:terablast",
+  "tm:round",
+  "tm:toxic",
+  "tm:hypervoice",
+  "tm:sing",
+  "tm:perishsong",
+  "tm:snarl",
+  "tm:uproar",
+  "tm:echoedvoice",
+  "tm:disarmingvoice",
+  "tm:helpinghand",
+  "tm:encore",
+  "tm:metronome",
+  "tm:boomburst",
+  "tm:gigaimpact",
+  "tm:hyperbeam",
+  "tm:calmmind",
+  "tm:charm",
+  "tm:taunt",
+  "tm:psychup",
+  "tm:batonpass",
+  "tm:lightscreen",
+  "tm:reflect",
+  "tm:shadowball",
+  "tm:hex",
+  "tm:willowisp",
+  "tm:poltergeist",
+  "tm:nightshade"
+ ],
+ "preEvolution": "cobbleeffort:melodroid"
+}

@@ -1,0 +1,47 @@
+{
+ "enabled": true,
+ "neededInstalledMods": [],
+ "neededUninstalledMods": [],
+ "spawns": [
+  {
+   "id": "melodroid-meadows",
+   "pokemon": "cobbleeffort:melodroid",
+   "presets": [
+    "natural"
+   ],
+   "type": "pokemon",
+   "spawnablePositionType": "grounded",
+   "bucket": "rare",
+   "level": "8-24",
+   "weight": 1.0,
+   "condition": {
+    "canSeeSky": true,
+    "timeRange": "day",
+    "biomes": [
+     "minecraft:meadow",
+     "minecraft:cherry_grove",
+     "minecraft:flower_forest",
+     "minecraft:sunflower_plains",
+     "minecraft:plains"
+    ]
+   }
+  },
+  {
+   "id": "melodroid-ancient-city",
+   "pokemon": "cobbleeffort:melodroid",
+   "presets": [
+    "natural"
+   ],
+   "type": "pokemon",
+   "spawnablePositionType": "grounded",
+   "bucket": "uncommon",
+   "level": "20-40",
+   "weight": 1.0,
+   "condition": {
+    "structures": [
+     "minecraft:ancient_city"
+    ]
+   }
+  }
+ ]
+}

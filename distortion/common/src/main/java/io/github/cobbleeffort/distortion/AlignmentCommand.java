@@ -41,6 +41,9 @@ public final class AlignmentCommand {
                                 .then(player().then(slot().executes(ctx -> distort(ctx, true)))))
                         .then(Commands.literal("revert").requires(src -> src.hasPermission(2))
                                 .then(player().then(slot().executes(ctx -> distort(ctx, false)))))
+                        .then(Commands.literal("encore").requires(src -> src.hasPermission(2))
+                                .then(Commands.argument("pos", net.minecraft.commands.arguments.coordinates.BlockPosArgument.blockPos())
+                                        .executes(AlignmentCommand::encore)))
                         .then(Commands.literal("rules").executes(AlignmentCommand::rules))));
     }
 
@@ -97,6 +100,19 @@ public final class AlignmentCommand {
     }
 
     @SuppressWarnings({"rawtypes", "unchecked"})
+    /** /distortion encore <pos>: the Encore song a singer standing there would hear (a jukebox within 20 blocks). */
+    private static int encore(com.mojang.brigadier.context.CommandContext<CommandSourceStack> ctx) {
+        net.minecraft.core.BlockPos pos = net.minecraft.commands.arguments.coordinates.BlockPosArgument.getBlockPos(ctx, "pos");
+        net.minecraft.resources.ResourceLocation song = EncoreJukebox.heard(ctx.getSource().getLevel(), pos);
+        if (song == null) {
+            ctx.getSource().sendFailure(Component.literal("No Encore song is playing within " + EncoreJukebox.RANGE + " blocks."));
+            return 0;
+        }
+        ctx.getSource().sendSuccess(() -> Component.literal("A singer there hears " + song + " (aspect "
+                + EncoreJukebox.PREFIX + song.getPath().replace('/', '_') + ")."), false);
+        return 1;
+    }
+
     private static int rules(com.mojang.brigadier.context.CommandContext<CommandSourceStack> ctx) {
         var rules = ctx.getSource().getLevel().getGameRules();
         ctx.getSource().sendSuccess(() -> Component.literal("CobbleEffort: Distortion game rules (/gamerule <name> <value>):")

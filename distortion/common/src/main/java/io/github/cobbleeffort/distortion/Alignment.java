@@ -56,13 +56,51 @@ public final class Alignment {
             0x8A4FC0, 18, 0x3A1E54, 0x9646C8, 18);
     public static final ElementalType CRYSTAL = ElementalTypes.register("Crystal", Component.translatable("cobblemon.type.crystal"),
             0x9EEAF2, 19, 0x3C96BE, 0xC8F5FA, 19);
+    /** Music: the type of CobbleEffort: Encore's singers (registered here, with Shadow and Crystal, so all three share
+     *  one icon sheet and one battle-engine patch). */
+    public static final ElementalType MUSIC = ElementalTypes.register("Music", Component.translatable("cobblemon.type.music"),
+            0xF070B8, 20, 0x6A1E5A, 0xF05AAE, 20);
 
     private Alignment() {
     }
 
+    /**
+     * Cobblemon gives every new Pokémon the Tera type of its primary type (TeraTypes.forElementalType, which throws
+     * for a type with none): a species whose primary type is ours (Encore's Music singers) would stop data loading.
+     * So each of our types gets a Tera type too, put into TeraTypes' private map by reflection; never picked at
+     * random (legalAsStatic false).
+     */
+    private static void registerTera(ElementalType type) {
+        try {
+            java.lang.reflect.Field f = com.cobblemon.mod.common.api.types.tera.TeraTypes.class.getDeclaredField("types");
+            f.setAccessible(true);
+            Object owner = java.lang.reflect.Modifier.isStatic(f.getModifiers()) ? null
+                    : com.cobblemon.mod.common.api.types.tera.TeraTypes.INSTANCE;
+            @SuppressWarnings("unchecked")
+            java.util.Map<net.minecraft.resources.ResourceLocation, com.cobblemon.mod.common.api.types.tera.TeraType> map =
+                    (java.util.Map<net.minecraft.resources.ResourceLocation, com.cobblemon.mod.common.api.types.tera.TeraType>) f.get(owner);
+            net.minecraft.resources.ResourceLocation id =
+                    net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("cobblemon", type.showdownId());
+            map.putIfAbsent(id, new OwnTera(type, id));
+        } catch (Throwable t) {
+            Distortion.LOG.error("Could not register a Tera type for {}", type.getName(), t);
+        }
+    }
+
+    /** The Tera type of one of our types. */
+    private record OwnTera(ElementalType type, net.minecraft.resources.ResourceLocation id)
+            implements com.cobblemon.mod.common.api.types.tera.TeraType {
+        @Override public net.minecraft.resources.ResourceLocation getId() { return id; }
+        @Override public String getName() { return type.getName(); }
+        @Override public boolean getLegalAsStatic() { return false; }
+        @Override public Component getDisplayName() { return type.getDisplayName(); }
+        @Override public String showdownId() { return type.showdownId(); }
+    }
+
     public static void init() {
         // touching the fields registers both types (common init, so the server and the client both know them)
-        Distortion.LOG.info("Registered the {} and {} types", SHADOW.getName(), CRYSTAL.getName());
+        Distortion.LOG.info("Registered the {}, {} and {} types", SHADOW.getName(), CRYSTAL.getName(), MUSIC.getName());
+        for (ElementalType t : new ElementalType[]{SHADOW, CRYSTAL, MUSIC}) registerTera(t);
         CobblemonEvents.POKEMON_ENTITY_SPAWN.subscribe(Priority.NORMAL, event -> {
             try {
                 if (!(event.getEntity() instanceof PokemonEntity entity)) return kotlin.Unit.INSTANCE;

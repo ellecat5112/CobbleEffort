@@ -1,0 +1,205 @@
+{
+ "implemented": true,
+ "nationalPokedexNumber": 3257,
+ "name": "Meitoxin",
+ "primaryType": "music",
+ "secondaryType": "poison",
+ "maleRatio": -1,
+ "height": 15,
+ "weight": 450,
+ "pokedex": [
+  "cobbleeffort.species.meitoxin.desc"
+ ],
+ "labels": [
+  "cobbleeffort",
+  "custom",
+  "encore",
+  "paradox"
+ ],
+ "aspects": [],
+ "abilities": [
+  "vocalsynth",
+  "poisontouch",
+  "h:punkrock"
+ ],
+ "eggGroups": [
+  "undiscovered"
+ ],
+ "baseStats": {
+  "hp": 100,
+  "attack": 110,
+  "defence": 85,
+  "special_attack": 85,
+  "special_defence": 80,
+  "speed": 65
+ },
+ "evYield": {
+  "hp": 0,
+  "attack": 2,
+  "defence": 0,
+  "special_attack": 0,
+  "special_defence": 0,
+  "speed": 0
+ },
+ "baseExperienceYield": 175,
+ "experienceGroup": "medium_fast",
+ "catchRate": 45,
+ "eggCycles": 20,
+ "baseFriendship": 70,
+ "shoulderMountable": false,
+ "baseScale": 0.826,
+ "hitbox": {
+  "width": 0.9,
+  "height": 1.875,
+  "fixed": false
+ },
+ "behaviour": {
+  "resting": {
+   "canSleep": true,
+   "willSleepOnBed": true,
+   "times": [
+    "day"
+   ],
+   "drowsyChance": 0.0014,
+   "rouseChance": 0.0042
+  },
+  "moving": {
+   "walk": {
+    "walkSpeed": 0.3
+   },
+   "swim": {
+    "avoidsWater": true,
+    "canSwimInWater": false
+   }
+  },
+  "combat": {
+   "willDefendOwner": true,
+   "willDefendSelf": true
+  }
+ },
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:note_block",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "cobblemon:poison_barb",
+    "percentage": 6.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:meiko/evil_food_eater_conchita"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.evolves\", \"with\": [\"Meitoxin\"], \"color\": \"light_purple\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794922,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "meiko/evil_food_eater_conchita"
+     }
+    },
+    "percentage": 3.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:meiko/jitterbug"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794923,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "meiko/jitterbug"
+     }
+    },
+    "percentage": 3.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:meiko/moonlight_children"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794924,
+     "minecraft:rarity": "rare",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "meiko/moonlight_children"
+     }
+    },
+    "percentage": 3.0
+   }
+  ]
+ },
+ "moves": [
+  "1:evilfoodeaterconchita",
+  "1:hum",
+  "1:sing",
+  "1:round",
+  "1:growl",
+  "8:disarmingvoice",
+  "14:echoedvoice",
+  "20:acid",
+  "26:vocalburst",
+  "32:poisonfang",
+  "38:harmonize",
+  "44:sludgebomb",
+  "50:hypervoice",
+  "56:toxicspikes",
+  "62:crescendo",
+  "68:gunkshot",
+  "tm:protect",
+  "tm:rest",
+  "tm:substitute",
+  "tm:facade",
+  "tm:sleeptalk",
+  "tm:snore",
+  "tm:endure",
+  "tm:terablast",
+  "tm:round",
+  "tm:toxic",
+  "tm:hypervoice",
+  "tm:sing",
+  "tm:perishsong",
+  "tm:snarl",
+  "tm:uproar",
+  "tm:echoedvoice",
+  "tm:disarmingvoice",
+  "tm:helpinghand",
+  "tm:encore",
+  "tm:metronome",
+  "tm:boomburst",
+  "tm:gigaimpact",
+  "tm:hyperbeam",
+  "tm:calmmind",
+  "tm:charm",
+  "tm:taunt",
+  "tm:psychup",
+  "tm:batonpass",
+  "tm:lightscreen",
+  "tm:reflect",
+  "tm:sludgebomb",
+  "tm:gunkshot",
+  "tm:venoshock",
+  "tm:toxicspikes",
+  "tm:poisonjab"
+ ],
+ "preEvolution": "cobbleeffort:melodroid"
+}

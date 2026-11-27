@@ -1,0 +1,50 @@
+{
+ "species": "cobbleeffort:lukariat",
+ "order": 0,
+ "variations": [
+  {
+   "aspects": [],
+   "poser": "cobbleeffort:lukariat",
+   "model": "cobbleeffort:lukariat.geo",
+   "texture": "cobbleeffort:textures/pokemon/3256_lukariat/lukariat.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3256_lukariat/lukariat_glow_0.png",
+       "cobbleeffort:textures/pokemon/3256_lukariat/lukariat_glow_1.png",
+       "cobbleeffort:textures/pokemon/3256_lukariat/lukariat_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3256_lukariat/lukariat_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3256_lukariat/lukariat_shiny_glow_0.png",
+       "cobbleeffort:textures/pokemon/3256_lukariat/lukariat_shiny_glow_1.png",
+       "cobbleeffort:textures/pokemon/3256_lukariat/lukariat_shiny_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  }
+ ]
+}

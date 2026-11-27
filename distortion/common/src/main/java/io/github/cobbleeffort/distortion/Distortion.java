@@ -132,6 +132,7 @@ public final class Distortion {
         MewDna.init();
         DistortionGameRules.init();
         Alignment.init();
+        EncoreJukebox.init();
         AlignmentCommand.init();
         dev.architectury.event.events.common.LifecycleEvent.SERVER_STARTED.register(server -> AlignmentEngine.installNow());
         // the ore in every overworld biome, with the other underground ores

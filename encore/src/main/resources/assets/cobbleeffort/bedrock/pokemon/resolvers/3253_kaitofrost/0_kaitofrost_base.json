@@ -1,0 +1,50 @@
+{
+ "species": "cobbleeffort:kaitofrost",
+ "order": 0,
+ "variations": [
+  {
+   "aspects": [],
+   "poser": "cobbleeffort:kaitofrost",
+   "model": "cobbleeffort:kaitofrost.geo",
+   "texture": "cobbleeffort:textures/pokemon/3253_kaitofrost/kaitofrost.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3253_kaitofrost/kaitofrost_glow_0.png",
+       "cobbleeffort:textures/pokemon/3253_kaitofrost/kaitofrost_glow_1.png",
+       "cobbleeffort:textures/pokemon/3253_kaitofrost/kaitofrost_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3253_kaitofrost/kaitofrost_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3253_kaitofrost/kaitofrost_shiny_glow_0.png",
+       "cobbleeffort:textures/pokemon/3253_kaitofrost/kaitofrost_shiny_glow_1.png",
+       "cobbleeffort:textures/pokemon/3253_kaitofrost/kaitofrost_shiny_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  }
+ ]
+}

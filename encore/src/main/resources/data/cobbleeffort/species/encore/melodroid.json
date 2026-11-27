@@ -1,0 +1,564 @@
+{
+ "implemented": true,
+ "nationalPokedexNumber": 3249,
+ "name": "Melodroid",
+ "primaryType": "music",
+ "maleRatio": -1,
+ "height": 9,
+ "weight": 300,
+ "pokedex": [
+  "cobbleeffort.species.melodroid.desc"
+ ],
+ "labels": [
+  "cobbleeffort",
+  "custom",
+  "encore",
+  "encore_singer",
+  "paradox"
+ ],
+ "aspects": [],
+ "abilities": [
+  "punkrock",
+  "soundproof",
+  "h:quarkdrive"
+ ],
+ "eggGroups": [
+  "undiscovered"
+ ],
+ "baseStats": {
+  "hp": 55,
+  "attack": 50,
+  "defence": 55,
+  "special_attack": 65,
+  "special_defence": 60,
+  "speed": 55
+ },
+ "evYield": {
+  "hp": 0,
+  "attack": 0,
+  "defence": 0,
+  "special_attack": 1,
+  "special_defence": 0,
+  "speed": 0
+ },
+ "baseExperienceYield": 66,
+ "experienceGroup": "medium_fast",
+ "catchRate": 45,
+ "eggCycles": 20,
+ "baseFriendship": 70,
+ "shoulderMountable": false,
+ "baseScale": 0.497,
+ "hitbox": {
+  "width": 0.9,
+  "height": 1.75,
+  "fixed": false
+ },
+ "behaviour": {
+  "resting": {
+   "canSleep": true,
+   "willSleepOnBed": true,
+   "times": [
+    "day"
+   ],
+   "drowsyChance": 0.0014,
+   "rouseChance": 0.0042
+  },
+  "moving": {
+   "walk": {
+    "walkSpeed": 0.3
+   },
+   "swim": {
+    "avoidsWater": true,
+    "canSwimInWater": false
+   }
+  },
+  "combat": {
+   "willDefendOwner": true,
+   "willDefendSelf": true
+  }
+ },
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:note_block",
+    "quantityRange": "0-1"
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "quantityRange": "1-3"
+   },
+   {
+    "item": "cobblemon:metal_coat",
+    "percentage": 3.0
+   },
+   {
+    "item": "minecraft:music_disc_13",
+    "components": {
+     "minecraft:jukebox_playable": {
+      "song": "cobbleeffort_encore:secret/inner_peace"
+     },
+     "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc.secret\"}",
+     "minecraft:lore": [
+      "{\"translate\": \"item.cobbleeffort_encore.disc.evolves\", \"with\": [\"???\"], \"color\": \"light_purple\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+      "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+     ],
+     "minecraft:custom_model_data": 794961,
+     "minecraft:rarity": "epic",
+     "minecraft:custom_data": {
+      "cobbleeffort_encore_disc": "secret/inner_peace"
+     }
+    },
+    "percentage": 1.5
+   }
+  ]
+ },
+ "moves": [
+  "1:hum",
+  "1:growl",
+  "1:sing",
+  "5:round",
+  "9:disarmingvoice",
+  "13:echoedvoice",
+  "17:vocalburst",
+  "21:supersonic",
+  "25:harmonize",
+  "29:hypervoice",
+  "33:autotune",
+  "37:beatdrop",
+  "41:perishsong",
+  "45:crescendo",
+  "tm:protect",
+  "tm:rest",
+  "tm:substitute",
+  "tm:facade",
+  "tm:sleeptalk",
+  "tm:snore",
+  "tm:endure",
+  "tm:terablast",
+  "tm:round",
+  "tm:toxic",
+  "tm:hypervoice",
+  "tm:sing",
+  "tm:perishsong",
+  "tm:snarl",
+  "tm:uproar",
+  "tm:echoedvoice",
+  "tm:disarmingvoice",
+  "tm:helpinghand",
+  "tm:encore",
+  "tm:metronome",
+  "tm:boomburst",
+  "tm:gigaimpact",
+  "tm:hyperbeam",
+  "tm:calmmind",
+  "tm:charm",
+  "tm:taunt",
+  "tm:psychup",
+  "tm:batonpass",
+  "tm:lightscreen",
+  "tm:reflect"
+ ],
+ "evolutions": [
+  {
+   "id": "melodroid_mikumarine",
+   "variant": "level_up",
+   "result": "cobbleeffort:mikumarine",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "worldismine"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_miku_world_is_mine"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_tetoblaze_2",
+   "variant": "level_up",
+   "result": "cobbleeffort:tetoblaze",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "override"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_teto_override"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_neruvolt_3",
+   "variant": "level_up",
+   "result": "cobbleeffort:neruvolt",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "gochagochaurusee"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_neru_gocha_gocha_urusee"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_kaitofrost_4",
+   "variant": "level_up",
+   "result": "cobbleeffort:kaitofrost",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "snowman"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_kaito_snowman"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_rintanium_5",
+   "variant": "level_up",
+   "result": "cobbleeffort:rintanium",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "meltdown"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_rin_meltdown"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_lensect_6",
+   "variant": "level_up",
+   "result": "cobbleeffort:lensect",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "paradichlorobenzene"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_len_paradichlorobenzene"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_lukariat_7",
+   "variant": "level_up",
+   "result": "cobbleeffort:lukariat",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "doublelariat"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_luka_double_lariat"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_meitoxin_8",
+   "variant": "level_up",
+   "result": "cobbleeffort:meitoxin",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "evilfoodeaterconchita"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_meiko_evil_food_eater_conchita"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_vflorette_9",
+   "variant": "level_up",
+   "result": "cobbleeffort:vflorette",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "goodbyedeclaration"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_flower_goodbye_declaration"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_gumiquake_10",
+   "variant": "level_up",
+   "result": "cobbleeffort:gumiquake",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "echo"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_gumi_echo"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_akarigust_11",
+   "variant": "level_up",
+   "result": "cobbleeffort:akarigust",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "kyofuuallback"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_akari_kyofuu_all_back"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_yukarimoon_12",
+   "variant": "level_up",
+   "result": "cobbleeffort:yukarimoon",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "tsukitabi"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_yukari_tsukitabi"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_spectria_13",
+   "variant": "level_up",
+   "result": "cobbleeffort:spectria",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "kageroudays"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_ia_kagerou_days"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_gakudrake_14",
+   "variant": "level_up",
+   "result": "cobbleeffort:gakudrake",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "dancingsamurai"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_gakupo_dancing_samurai"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_mayumare_15",
+   "variant": "level_up",
+   "result": "cobbleeffort:mayumare",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "liesandplushies"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_mayu_lies_and_plushies"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_zunkotune_16",
+   "variant": "level_up",
+   "result": "cobbleeffort:zunkotune",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "ainoprincess"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_zunko_ai_no_princess"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_lilyrock_17",
+   "variant": "level_up",
+   "result": "cobbleeffort:lilyrock",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "collapsingdystopia"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_lily_collapsing_dystopia"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_kafairy_18",
+   "variant": "level_up",
+   "result": "cobbleeffort:kafairy",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "kyukurarin"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_kafu_kyu_kurarin"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_fukashade_19",
+   "variant": "level_up",
+   "result": "cobbleeffort:fukashade",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "deadendstreet"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_fukase_dead_end_street"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_seeuprism_20",
+   "variant": "level_up",
+   "result": "cobbleeffort:seeuprism",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "ifantasy"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_seeu_i_fantasy"
+    }
+   ]
+  },
+  {
+   "id": "melodroid_omnitone_21",
+   "variant": "level_up",
+   "result": "cobbleeffort:omnitone",
+   "consumeHeldItem": false,
+   "learnableMoves": [
+    "innerpeace"
+   ],
+   "requirements": [
+    {
+     "variant": "level",
+     "minLevel": 1
+    },
+    {
+     "variant": "properties",
+     "target": "aspect=encore_secret_inner_peace"
+    }
+   ]
+  }
+ ]
+}

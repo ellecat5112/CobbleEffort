@@ -1,0 +1,50 @@
+{
+ "species": "cobbleeffort:gakudrake",
+ "order": 0,
+ "variations": [
+  {
+   "aspects": [],
+   "poser": "cobbleeffort:gakudrake",
+   "model": "cobbleeffort:gakudrake.geo",
+   "texture": "cobbleeffort:textures/pokemon/3263_gakudrake/gakudrake.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3263_gakudrake/gakudrake_glow_0.png",
+       "cobbleeffort:textures/pokemon/3263_gakudrake/gakudrake_glow_1.png",
+       "cobbleeffort:textures/pokemon/3263_gakudrake/gakudrake_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3263_gakudrake/gakudrake_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3263_gakudrake/gakudrake_shiny_glow_0.png",
+       "cobbleeffort:textures/pokemon/3263_gakudrake/gakudrake_shiny_glow_1.png",
+       "cobbleeffort:textures/pokemon/3263_gakudrake/gakudrake_shiny_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "species": "cobbleeffort:neruvolt",
+ "order": 0,
+ "variations": [
+  {
+   "aspects": [],
+   "poser": "cobbleeffort:neruvolt",
+   "model": "cobbleeffort:neruvolt.geo",
+   "texture": "cobbleeffort:textures/pokemon/3252_neruvolt/neruvolt.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3252_neruvolt/neruvolt_glow_0.png",
+       "cobbleeffort:textures/pokemon/3252_neruvolt/neruvolt_glow_1.png",
+       "cobbleeffort:textures/pokemon/3252_neruvolt/neruvolt_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3252_neruvolt/neruvolt_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3252_neruvolt/neruvolt_shiny_glow_0.png",
+       "cobbleeffort:textures/pokemon/3252_neruvolt/neruvolt_shiny_glow_1.png",
+       "cobbleeffort:textures/pokemon/3252_neruvolt/neruvolt_shiny_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  }
+ ]
+}

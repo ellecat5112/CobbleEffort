@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "tag": "minecraft:creeper_drop_music_discs"
+ },
+ "result": {
+  "id": "minecraft:music_disc_13",
+  "count": 1,
+  "components": {
+   "minecraft:jukebox_playable": {
+    "song": "cobbleeffort_encore:len/paradichlorobenzene"
+   },
+   "minecraft:item_name": "{\"translate\": \"item.cobbleeffort_encore.disc\"}",
+   "minecraft:lore": [
+    "{\"translate\": \"item.cobbleeffort_encore.disc.evolves\", \"with\": [\"Lensect\"], \"color\": \"light_purple\", \"italic\": false}",
+    "{\"translate\": \"item.cobbleeffort_encore.disc.standin\", \"color\": \"gray\", \"italic\": false}",
+    "{\"translate\": \"item.cobbleeffort_encore.disc.override\", \"color\": \"dark_gray\", \"italic\": false}"
+   ],
+   "minecraft:custom_model_data": 794916,
+   "minecraft:rarity": "rare",
+   "minecraft:custom_data": {
+    "cobbleeffort_encore_disc": "len/paradichlorobenzene"
+   }
+  }
+ }
+}

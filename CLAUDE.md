@@ -665,6 +665,27 @@ forms via Cobblemon's cosmetic slot and aspects. Built against Cobblemon 1.8.4 /
   parses "<drive>[_shiny]". Rods lying in the xy plane get ry ~ +-90: their width `t` becomes depth and `t2` the in-plane
   width, and their broad faces are "east"/"west" (paint stripes there); near-vertical rods with a slight x lean flip
   the same way, so build tall cones as stacked boxes. `_boxmodel.layout` starts wide enough for the widest box.
+- **CobbleEffort: Encore** (`encore/`, a fifth add-on, data and assets only: no code, no Gradle; the user's request):
+  Melodroid (#3249, Music) + one evolution per type (#3250-3269, Music/<type>, 18 types + Shadow + Crystal) + a secret
+  one (Omnitone #3270, Music/Psychic, a respectful monk-inspired robot; secret disc, never crafted). Roster, songs,
+  signature moves: `tools/encore/encore_roster.py` (a song = (slug, title, bpm, mode, groove); the first per voice is
+  the evolution song and names the signature move). The **Music type and the jukebox listener live in Distortion**
+  (0.17.0: `Alignment.MUSIC` textureX 20, icon 3 of alignment_types.png, chart in alignment_engine.js;
+  `EncoreJukebox`: once a second, a sent-out Pokémon whose species has label `encore_singer` within 20 blocks of a
+  jukebox playing a `cobbleeffort_encore:<voice>/<song>` song gets forced aspect `encore_<voice>_<song>`; evolutions
+  are level_up + `properties aspect=...`; Cobblemon's `new Pokemon()` takes the Tera type of the PRIMARY type and
+  throws when there is none, which stops data loading: `Alignment.registerTera` puts Shadow/Crystal/Music Tera types
+  into TeraTypes' private map by reflection). Species are built by newmons build.py (label `encore` -> RES switched to
+  `encore/src/main/resources` like Digital's; lang `assets/cobbleeffort_encore/lang/en_us.json`, own dex
+  `cobbleeffort:encore`, moves/abilities with `"encore": True`, `EXTERNAL_MOVES` = Distortion's Shadow/Crystal moves
+  for check()), models on `models/_singer.py` (robot idol: hair styles twintails/drills/side/long/ponytail/short/
+  braids, bottoms, sleeves, `arms="forward"`, `wings()`, props). Discs: `tools/encore/make_encore.py [--audio]`
+  (Music Disc 13 + components jukebox_playable/item_name/lore/custom_model_data 794901+, inline sound events in
+  `jukebox_song`, stonecutter recipes from `#minecraft:creeper_drop_music_discs`, drops via component drop entries);
+  audio = ORIGINAL tunes from `tools/encore/compose.py` (additive formant "la-la" voice, ~43 s, mono 22 kHz Vorbis
+  q0, ~145 KB): never download or ship the real songs (the user asked for MP3s; we declined: copyrighted).
+  `tools/encore/make_jar.py` -> `encore/build/libs/cobbleeffort-encore-<v>.zip`; make_share takes `--encore`.
+  Engine test: `scratchpad/tools/music_sim.js <sd> <distortion data> <encore data/cobbleeffort>`.
 - Paradox megas: `tools/megas/build.py --cobblemon <res>` (switches off every layer the stack's resolvers give the base
   form, since Cobblemon merges layers by name into the mega; config for all 22 in MEGAS: types, ability, stats = base + 100 with Ancient
   odd / Future even, stone, recipe, dex text). One hand-built box model per mega in `tools/megas/models/<species>.py`
