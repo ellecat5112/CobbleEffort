@@ -1,0 +1,172 @@
+{
+ "implemented": true,
+ "nationalPokedexNumber": 3234,
+ "name": "Galloping Gale",
+ "primaryType": "flying",
+ "secondaryType": "ghost",
+ "maleRatio": -1,
+ "height": 22,
+ "weight": 900,
+ "pokedex": [
+  "cobbleeffort.species.gallopinggale.desc"
+ ],
+ "labels": [
+  "cobbleeffort",
+  "custom",
+  "legendary",
+  "paradox"
+ ],
+ "aspects": [],
+ "abilities": [
+  "protosynthesis"
+ ],
+ "eggGroups": [
+  "undiscovered"
+ ],
+ "baseStats": {
+  "hp": 80,
+  "attack": 100,
+  "defence": 80,
+  "special_attack": 125,
+  "special_defence": 90,
+  "speed": 105
+ },
+ "evYield": {
+  "hp": 0,
+  "attack": 0,
+  "defence": 0,
+  "special_attack": 3,
+  "special_defence": 0,
+  "speed": 0
+ },
+ "baseExperienceYield": 290,
+ "experienceGroup": "slow",
+ "catchRate": 3,
+ "eggCycles": 20,
+ "baseFriendship": 35,
+ "shoulderMountable": false,
+ "baseScale": 1.152,
+ "hitbox": {
+  "width": 2.0,
+  "height": 2.375,
+  "fixed": false
+ },
+ "behaviour": {
+  "resting": {
+   "canSleep": true,
+   "willSleepOnBed": true,
+   "times": [
+    "day"
+   ],
+   "drowsyChance": 0.0014,
+   "rouseChance": 0.0042
+  },
+  "moving": {
+   "walk": {
+    "walkSpeed": 0.3
+   },
+   "swim": {
+    "avoidsWater": true,
+    "canSwimInWater": false
+   },
+   "fly": {
+    "canFly": true,
+    "flySpeedHorizontal": "0.4"
+   }
+  },
+  "combat": {
+   "willDefendOwner": true,
+   "willDefendSelf": true
+  }
+ },
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:feather",
+    "quantityRange": "2-4"
+   },
+   {
+    "item": "minecraft:phantom_membrane",
+    "quantityRange": "1-2"
+   },
+   {
+    "item": "cobblemon:sharp_beak",
+    "percentage": 8.0
+   },
+   {
+    "item": "cobblemon:spell_tag",
+    "percentage": 6.0
+   }
+  ]
+ },
+ "moves": [
+  "1:gust",
+  "1:astonish",
+  "1:leer",
+  "10:hex",
+  "20:airslash",
+  "30:shadowball",
+  "40:hurricane",
+  "50:tailwind",
+  "60:bleakwindstorm",
+  "70:phantomforce",
+  "tm:aerialace",
+  "tm:airslash",
+  "tm:bravebird",
+  "tm:fly",
+  "tm:hurricane",
+  "tm:roost",
+  "tm:skyattack",
+  "tm:steelwing",
+  "tm:tailwind",
+  "tm:uturn",
+  "tm:agility",
+  "tm:doubleteam",
+  "tm:swift",
+  "tm:protect",
+  "tm:rest",
+  "tm:substitute",
+  "tm:facade",
+  "tm:sleeptalk",
+  "tm:endure",
+  "tm:terablast",
+  "tm:gigaimpact",
+  "tm:hyperbeam",
+  "tm:sunnyday",
+  "tm:raindance",
+  "tm:defog",
+  "tm:dualwingbeat",
+  "tm:pounce",
+  "tm:takedown",
+  "tm:scaryface",
+  "tm:helpinghand",
+  "tm:bodyslam",
+  "tm:crunch",
+  "tm:bite",
+  "tm:roar",
+  "tm:stompingtantrum",
+  "tm:bulldoze",
+  "tm:irontail",
+  "tm:calmmind",
+  "tm:reflect",
+  "tm:lightscreen",
+  "tm:snarl",
+  "tm:doubleedge",
+  "tm:extrasensory",
+  "tm:shadowball",
+  "tm:weatherball",
+  "tm:shadowclaw",
+  "tm:hex",
+  "tm:poltergeist",
+  "tm:phantomforce",
+  "tm:willowisp",
+  "tm:nightshade",
+  "tm:spite",
+  "tm:confuseray",
+  "tm:curse",
+  "tm:destinybond",
+  "tm:painsplit",
+  "tm:ominouswind"
+ ]
+}

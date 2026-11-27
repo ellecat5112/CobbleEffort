@@ -28,6 +28,28 @@
     },
     {
      "type": "minecraft:item",
+     "name": "minecraft:echo_shard",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:set_components",
+       "components": {
+        "minecraft:custom_name": "{\"translate\": \"item.cobbleeffort.axe_fossil\", \"italic\": false}",
+        "minecraft:lore": [
+         "{\"translate\": \"item.cobbleeffort.axe_fossil.tooltip\", \"color\": \"gray\", \"italic\": false}"
+        ],
+        "minecraft:custom_model_data": 794805,
+        "minecraft:rarity": "uncommon",
+        "minecraft:max_stack_size": 16,
+        "minecraft:custom_data": {
+         "cobbleeffort_fossil": "axe"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
      "name": "minecraft:brown_mushroom",
      "weight": 3
     },

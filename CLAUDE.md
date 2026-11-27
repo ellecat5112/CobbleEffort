@@ -657,6 +657,14 @@ forms via Cobblemon's cosmetic slot and aspects. Built against Cobblemon 1.8.4 /
   add G4P_MYTH (labels mythical + paradox). Bristle Horn's Sky Forme = SPECIES `forms` "Sky" (aspect sky-forme) +
   `form_models` [("sky-forme", "bristlehorn_sky")] + `data_files` cosmetic_items (Pink Petals). Cobblemon 1.8.4 has no
   `cobblemon:charcoal` (it is `charcoal_stick`) and no plates: check drop ids against its lang (1.13.0 fixed Gen 1-3's).
+  **Gen 5 paradox legends** (1.14.0, #3232-3248, line "paradox_gen5"): the Tao dragons on `_tao.py` (theropod),
+  Kyurems/Keldeo/Tornadus on `_digibeast.quadruped`, Landorus on `_digibody.humanoid`. Whole Kyurem's Sheer Frost =
+  CUSTOM_ABILITIES (ignoreAbility + 30% freeze on contact either way; engine-tested). Hewing Horn has no spawns: the Axe
+  Fossil (fossils.py key "axe", cmd 5) is in spire_stump's archaeology loot. Iron Pilot's Drives = cosmetic items (Blaze
+  Rod / Prismarine Shard / Blue Ice) -> forms Burn/Douse/Chill (secondaryType) + FORM_VARIANTS texture variants; its P()
+  parses "<drive>[_shiny]". Rods lying in the xy plane get ry ~ +-90: their width `t` becomes depth and `t2` the in-plane
+  width, and their broad faces are "east"/"west" (paint stripes there); near-vertical rods with a slight x lean flip
+  the same way, so build tall cones as stacked boxes. `_boxmodel.layout` starts wide enough for the widest box.
 - Paradox megas: `tools/megas/build.py --cobblemon <res>` (switches off every layer the stack's resolvers give the base
   form, since Cobblemon merges layers by name into the mega; config for all 22 in MEGAS: types, ability, stats = base + 100 with Ancient
   odd / Future even, stone, recipe, dex text). One hand-built box model per mega in `tools/megas/models/<species>.py`

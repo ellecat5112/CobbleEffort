@@ -1,0 +1,26 @@
+{
+ "enabled": true,
+ "neededInstalledMods": [],
+ "neededUninstalledMods": [],
+ "spawns": [
+  {
+   "id": "eternaloverheating-noon",
+   "pokemon": "cobbleeffort:eternaloverheating",
+   "presets": [
+    "natural"
+   ],
+   "type": "pokemon",
+   "spawnablePositionType": "grounded",
+   "bucket": "ultra-rare",
+   "level": "70-75",
+   "weight": 1.0,
+   "condition": {
+    "canSeeSky": true,
+    "timeRange": "noon",
+    "biomes": [
+     "#cobblemon:is_desert"
+    ]
+   }
+  }
+ ]
+}

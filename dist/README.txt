@@ -2,7 +2,7 @@
                      CobbleEffort @VERSION@: extra cosmetic forms for Cobblemon                     
 ====================================================================================================
 
-CobbleEffort adds 41 collections of cosmetic forms (1488 Pokemon) to Cobblemon, plus 280 new
+CobbleEffort adds 41 collections of cosmetic forms (1488 Pokemon) to Cobblemon, plus 297 new
 Pokemon. Each form is a new look for an existing Cobblemon model. Every cosmetic covers whole
 evolutionary lines: if one stage has it, its pre-evolutions and evolutions have it too, and the look
 stays through evolution, gender, regional forms, megas and shinies (shinies get their own version).
@@ -4293,6 +4293,148 @@ cobbleeffort:cavitot.
   heart of the End and claimed to have built the world. Its halo turns slowly, keeping the cosmos in
   order."
   * Wild: very rare on the End's main island.
+
+#3232 LAGGING LUCK  (Psychic / Poison; Protosynthesis)
+  a slouching Victini with a lopsided V of one huge peach ear and a long maroon blade, half-lidded
+  eyes, a lolling tongue, a magenta star on its chest and one finger pointing smugly ahead
+  Stats: HP 100  Atk 90  Def 100  SpA 120  SpD 100  Spe 90  (total 600)
+  Pokedex: "A Pokémon resembling Victini, described in an old book of superstitions as a sulking imp
+  that brought losing streaks to anyone who annoyed it. It can't be bothered to grant anyone
+  victory."
+  * Wild: very rare at night in mangrove swamps.
+
+#3233 IRON TRIUMPH  (Fire / Steel; Quark Drive)
+  a sleek white robot Victini with a V of two long red blades, sharp blue eyes, round mitts banded
+  in red zigzags, a red scarf tail and blade legs roaring with flame
+  Stats: HP 90  Atk 120  Def 100  SpA 100  SpD 90  Spe 100  (total 600)
+  Pokedex: "A Pokémon resembling Victini, recorded in a report about a machine that streaked across
+  the Nether on legs of flame. Whoever it fights beside is said never to lose."
+  * Wild: very rare in the Nether's basalt deltas.
+
+#3234 GALLOPING GALE  (Flying / Ghost; Protosynthesis)
+  a wild horse of storm cloud: a fluffy white body with green patches, green legs banded in cloud, a
+  dark violet horned mask and a vast curling mane and tail of grey and white cloud
+  Stats: HP 80  Atk 100  Def 80  SpA 125  SpD 90  Spe 105  (total 580)
+  Pokedex: "A Pokémon resembling Tornadus, described in herders' tales as a ghostly horse of storm
+  cloud that galloped across the hills ahead of every gale."
+  * Wild: very rare in windswept hills while it rains.
+
+#3235 TYPHORTRA  (Dragon / Poison; Protosynthesis)
+  a long charcoal dragon with cream belly plates and a billowing purple storm cloud along its back,
+  curling round its head, a fanged crocodile snout and lightning-jagged purple tail fins
+  Stats: HP 85  Atk 120  Def 80  SpA 115  SpD 80  Spe 100  (total 580)
+  Pokedex: "A Pokémon resembling Thundurus, described in an ancient chronicle as a dragon that
+  crawled under a poisonous thundercloud. Its storms left whole valleys withered."
+  * Wild: very rare in savannas during thunderstorms.
+
+#3236 ETERNAL OVERHEATING  (Fire / Flying; Protosynthesis)
+  a feathered white Reshiram with ragged crescent wings flushed with glowing orange and pink, a
+  crown of spiky feathers, roaring jaws and a tail streaming into orange flame
+  Stats: HP 100  Atk 120  Def 100  SpA 150  SpD 120  Spe 90  (total 680)
+  Pokedex: "A Pokémon resembling Reshiram, described in a desert people's legend as a feathered
+  dragon whose wings burned for ever without being consumed."
+  * Wild: very rare at noon in deserts.
+
+#3237 IRON ENGINE  (Fire / Fairy; Quark Drive)
+  a white armoured robot Reshiram seamed with glowing red, a blue visor, a mane of pink-red flame,
+  broad curved wing blades and a jet turbine tail roaring pink-red fire
+  Stats: HP 100  Atk 110  Def 100  SpA 150  SpD 110  Spe 110  (total 680)
+  Pokedex: "A Pokémon resembling Reshiram, recorded in a report about a machine whose turbine tail
+  roared over a volcano. The fire it breathes is said to purify whatever it touches."
+  * Wild: very rare in volcanic biomes.
+
+#3238 UNSTOPPABLE STORM  (Electric / Flying; Protosynthesis)
+  a storm-dark Zekrom with two pairs of angular wings split by glowing cyan bands, a red eye, hooked
+  claws and a tail ringed with cyan light
+  Stats: HP 100  Atk 150  Def 120  SpA 100  SpD 100  Spe 110  (total 680)
+  Pokedex: "A Pokémon resembling Zekrom, described in a mountain shrine's records as a dragon of
+  thunderclouds that no wall, army or wind could ever stop."
+  * Wild: very rare on mountains during thunderstorms.
+
+#3239 IRON BOOM  (Electric / Dark; Quark Drive)
+  a hulking glossy black robot Zekrom with starry cyan panels, drum turbines on its shoulders, cyan
+  jet wings, red eyes and a spiked drum of a tail
+  Stats: HP 110  Atk 150  Def 120  SpA 100  SpD 100  Spe 100  (total 680)
+  Pokedex: "A Pokémon resembling Zekrom, recorded in a report about a machine whose drum turbines
+  spun up a storm over the badlands. Each step it takes thunders like a cannon."
+  * Wild: very rare in badlands during thunderstorms.
+
+#3240 SOARING BOUNTY  (Flying / Dragon; Protosynthesis)
+  a winged Landorus: a powerful orange body marked violet and rose, great orange wings with violet-
+  tipped feathers, white cloud round its wrists and ankles, a striped tail and a white spiked helm
+  Stats: HP 89  Atk 125  Def 90  SpA 115  SpD 80  Spe 101  (total 600)
+  Pokedex: "A Pokémon resembling Landorus, described in farmers' songs as a winged giant that soared
+  over the peaks and scattered rich harvests wherever its shadow fell."
+  * Wild: very rare by day on stony peaks.
+
+#3241 WHOLE KYUREM  (Ice / Dragon; Sheer Frost (its own: its moves ignore the target's ability, and making contact either way has a 30% chance to freeze the other Pokémon))
+  a grey four-legged dragon buried under jagged crusts of pale blue ice bristling with shards,
+  yellow eyes in an icy crest and a long black cable tail ending in a glowing pink ring
+  Stats: HP 120  Atk 150  Def 90  SpA 150  SpD 100  Spe 90  (total 700)
+  Pokedex: "The original dragon Pokémon, described in the oldest Unovan legend as a single great
+  dragon of ice before it was ever split in three. Its frost freezes even the power of other
+  Pokémon."
+  * Wild: very rare at night in glacial biomes.
+
+#3242 FALSE DEITY  (Ice / Dark; Protosynthesis)
+  a shaggy Kyurem with ragged white fur over a dark grey body, tall blades of pale blue ice on its
+  back and head, magenta spikes and claws and a ringed tail
+  Stats: HP 125  Atk 130  Def 90  SpA 130  SpD 90  Spe 95  (total 660)
+  Pokedex: "A Pokémon resembling Kyurem, described in a frozen village's warnings as a shaggy beast
+  that demanded worship as a god and froze those who refused."
+  * Wild: very rare at night in snowy taigas.
+
+#3243 IRON UTOPIA  (Ice / Psychic; Quark Drive)
+  a sleek pale grey robot Kyurem with a black visor and pink pixel eye, frosted crests tipped with
+  pink crystal, a great wing blade ending in pink crystal cones and a spiked drum tail
+  Stats: HP 110  Atk 100  Def 110  SpA 140  SpD 110  Spe 90  (total 660)
+  Pokedex: "A Pokémon resembling Kyurem, recorded in a report about a machine that walked out of a
+  blizzard promising a perfect, frozen world. Pink crystals drift around it wherever it goes."
+  * Wild: very rare by day in tundras.
+
+#3244 IRON RESOLVE  (Water / Steel; Quark Drive)
+  a small robot pony of grey and blue armour with a starry blue sword-horn, a round red helm and
+  ponytail crowned with three coloured feathers, a starry tail and glowing starry hooves
+  Stats: HP 90  Atk 110  Def 100  SpA 110  SpD 80  Spe 90  (total 580)
+  Pokedex: "A Pokémon resembling Keldeo, recorded in a report about a small machine that patrolled a
+  river at night, sword raised. Nothing could make it break its oath to protect the weak."
+  * Wild: very rare at night along rivers.
+
+#3245 STONE REFRAIN  (Rock / Fighting; Protosynthesis)
+  a stone-age Meloetta with a horned white face, long green hair knotted with bones, a stone-tipped
+  spear and a koi-like white tail splashed with orange
+  Stats: HP 100  Atk 128  Def 90  SpA 77  SpD 77  Spe 128  (total 600)
+  Pokedex: "A Pokémon resembling Meloetta, painted on cave walls dancing with a spear among hunters.
+  Its booming chants were said to make the whole cave ring for days."
+  * Wild: very rare in lush caves.
+
+#3246 IRON IDOL  (Steel / Fairy; Quark Drive)
+  a robot Meloetta with a black head whose face is a screen of cyan pixels, long curving cyan hair
+  panels dotted white, a grey skirt, cyan-tipped arms and thin white legs
+  Stats: HP 100  Atk 77  Def 77  SpA 128  SpD 128  Spe 90  (total 600)
+  Pokedex: "A Pokémon resembling Meloetta, recorded in a report about a machine that sang to crowds
+  in a blossoming grove. Its songs are made of sounds no voice could ever reach."
+  * Wild: very rare by day in cherry groves.
+
+#3247 HEWING HORN  (Bug / Rock; Protosynthesis)
+  a living beetle Genesect: a dark red segmented body under cream bone plates, a great crescent stag
+  horn, black lenses with green eyes, pale blue scythe blades and slate-blue feathered wings
+  Stats: HP 75  Atk 130  Def 110  SpA 85  SpD 90  Spe 110  (total 600)
+  Pokedex: "A Pokémon resembling Genesect, revived from a fossil found in a petrified stump. Long
+  before anyone rebuilt it, it was a living beetle that hewed down trees with its horn."
+  * Revive it from an Axe Fossil (found, rarely, by brushing the suspicious gravel round petrified
+    spire stumps in forests and swamps) at a Restoration Tank.
+
+#3248 IRON PILOT  (Steel / Electric; Quark Drive)
+  a little robot pilot hanging from a great swept navy flying-wing with glowing slots, a black visor
+  head with glowing OO eyes, a slim white body and jet-thruster legs
+  Stats: HP 80  Atk 110  Def 90  SpA 130  SpD 90  Spe 100  (total 600)
+  Pokedex: "A Pokémon resembling Genesect, recorded in a report about a little robot that glided
+  over the peaks under a great wing. Fitted with a different drive, its engines burn a different
+  colour."
+  * Wild: very rare by day on jagged peaks.
+  * Drives (its cosmetic slot): a Blaze Rod makes it Steel/Fire, a Prismarine Shard Steel/Water and
+    Blue Ice Steel/Ice, each with its own engine glow.
 
 ====================================================================================================
 PARADOX MEGA EVOLUTIONS (needs Mega Showdown)

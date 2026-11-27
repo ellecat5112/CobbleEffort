@@ -1,0 +1,24 @@
+{
+ "enabled": true,
+ "neededInstalledMods": [],
+ "neededUninstalledMods": [],
+ "spawns": [
+  {
+   "id": "ironengine-volcano",
+   "pokemon": "cobbleeffort:ironengine",
+   "presets": [
+    "natural"
+   ],
+   "type": "pokemon",
+   "spawnablePositionType": "grounded",
+   "bucket": "ultra-rare",
+   "level": "70-75",
+   "weight": 1.0,
+   "condition": {
+    "biomes": [
+     "#cobblemon:is_volcanic"
+    ]
+   }
+  }
+ ]
+}

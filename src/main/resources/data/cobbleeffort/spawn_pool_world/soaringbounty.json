@@ -1,0 +1,26 @@
+{
+ "enabled": true,
+ "neededInstalledMods": [],
+ "neededUninstalledMods": [],
+ "spawns": [
+  {
+   "id": "soaringbounty-peaks",
+   "pokemon": "cobbleeffort:soaringbounty",
+   "presets": [
+    "natural"
+   ],
+   "type": "pokemon",
+   "spawnablePositionType": "grounded",
+   "bucket": "ultra-rare",
+   "level": "65-70",
+   "weight": 1.0,
+   "condition": {
+    "canSeeSky": true,
+    "timeRange": "day",
+    "biomes": [
+     "minecraft:stony_peaks"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "enabled": true,
+ "neededInstalledMods": [],
+ "neededUninstalledMods": [],
+ "spawns": [
+  {
+   "id": "gallopinggale-rain",
+   "pokemon": "cobbleeffort:gallopinggale",
+   "presets": [
+    "natural"
+   ],
+   "type": "pokemon",
+   "spawnablePositionType": "grounded",
+   "bucket": "ultra-rare",
+   "level": "65-70",
+   "weight": 1.0,
+   "condition": {
+    "canSeeSky": true,
+    "isRaining": true,
+    "biomes": [
+     "minecraft:windswept_hills",
+     "minecraft:windswept_gravelly_hills"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "species": "cobbleeffort:ironpilot",
+ "order": 0,
+ "variations": [
+  {
+   "aspects": [],
+   "poser": "cobbleeffort:ironpilot",
+   "model": "cobbleeffort:ironpilot.geo",
+   "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_glow_0.png",
+       "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_glow_1.png",
+       "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_shiny_glow_0.png",
+       "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_shiny_glow_1.png",
+       "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_shiny_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "burn-drive"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_burn.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_burn_glow.png"
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "burn-drive",
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_burn_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_burn_shiny_glow.png"
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "douse-drive"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_douse.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_douse_glow.png"
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "douse-drive",
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_douse_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_douse_shiny_glow.png"
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "chill-drive"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_chill.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_chill_glow.png"
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "chill-drive",
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_chill_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": "cobbleeffort:textures/pokemon/3248_ironpilot/ironpilot_chill_shiny_glow.png"
+    }
+   ]
+  }
+ ]
+}

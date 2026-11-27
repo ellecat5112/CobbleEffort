@@ -1,0 +1,26 @@
+{
+ "enabled": true,
+ "neededInstalledMods": [],
+ "neededUninstalledMods": [],
+ "spawns": [
+  {
+   "id": "ironutopia-tundra",
+   "pokemon": "cobbleeffort:ironutopia",
+   "presets": [
+    "natural"
+   ],
+   "type": "pokemon",
+   "spawnablePositionType": "grounded",
+   "bucket": "ultra-rare",
+   "level": "75-80",
+   "weight": 1.0,
+   "condition": {
+    "canSeeSky": true,
+    "timeRange": "day",
+    "biomes": [
+     "#cobblemon:is_tundra"
+    ]
+   }
+  }
+ ]
+}

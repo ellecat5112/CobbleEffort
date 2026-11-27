@@ -1,0 +1,50 @@
+{
+ "species": "cobbleeffort:wholekyurem",
+ "order": 0,
+ "variations": [
+  {
+   "aspects": [],
+   "poser": "cobbleeffort:wholekyurem",
+   "model": "cobbleeffort:wholekyurem.geo",
+   "texture": "cobbleeffort:textures/pokemon/3241_wholekyurem/wholekyurem.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3241_wholekyurem/wholekyurem_glow_0.png",
+       "cobbleeffort:textures/pokemon/3241_wholekyurem/wholekyurem_glow_1.png",
+       "cobbleeffort:textures/pokemon/3241_wholekyurem/wholekyurem_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3241_wholekyurem/wholekyurem_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3241_wholekyurem/wholekyurem_shiny_glow_0.png",
+       "cobbleeffort:textures/pokemon/3241_wholekyurem/wholekyurem_shiny_glow_1.png",
+       "cobbleeffort:textures/pokemon/3241_wholekyurem/wholekyurem_shiny_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  }
+ ]
+}

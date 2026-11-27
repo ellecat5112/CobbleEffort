@@ -1,0 +1,50 @@
+{
+ "species": "cobbleeffort:irontriumph",
+ "order": 0,
+ "variations": [
+  {
+   "aspects": [],
+   "poser": "cobbleeffort:irontriumph",
+   "model": "cobbleeffort:irontriumph.geo",
+   "texture": "cobbleeffort:textures/pokemon/3233_irontriumph/irontriumph.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3233_irontriumph/irontriumph_glow_0.png",
+       "cobbleeffort:textures/pokemon/3233_irontriumph/irontriumph_glow_1.png",
+       "cobbleeffort:textures/pokemon/3233_irontriumph/irontriumph_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  },
+  {
+   "aspects": [
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3233_irontriumph/irontriumph_shiny.png",
+   "layers": [
+    {
+     "name": "cobbleeffort_glow",
+     "emissive": true,
+     "translucent": true,
+     "texture": {
+      "frames": [
+       "cobbleeffort:textures/pokemon/3233_irontriumph/irontriumph_shiny_glow_0.png",
+       "cobbleeffort:textures/pokemon/3233_irontriumph/irontriumph_shiny_glow_1.png",
+       "cobbleeffort:textures/pokemon/3233_irontriumph/irontriumph_shiny_glow_2.png"
+      ],
+      "fps": 6,
+      "loop": true
+     }
+    }
+   ]
+  }
+ ]
+}

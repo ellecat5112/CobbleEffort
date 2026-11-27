@@ -66,6 +66,8 @@ class Model:
     def layout(self):
         nets = [(2 * (b.size[0] + b.size[2]), b.size[2] + b.size[1]) for b in self.boxes]
         tw = 64
+        while tw < max(n[0] for n in nets):                 # one very wide box (a flying wing) must fit a shelf
+            tw *= 2
         while True:
             order = sorted(range(len(nets)), key=lambda r: (-nets[r][1], -nets[r][0]))
             x = y = shelf = 0

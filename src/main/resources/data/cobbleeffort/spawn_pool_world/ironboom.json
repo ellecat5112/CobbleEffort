@@ -1,0 +1,26 @@
+{
+ "enabled": true,
+ "neededInstalledMods": [],
+ "neededUninstalledMods": [],
+ "spawns": [
+  {
+   "id": "ironboom-storm",
+   "pokemon": "cobbleeffort:ironboom",
+   "presets": [
+    "natural"
+   ],
+   "type": "pokemon",
+   "spawnablePositionType": "grounded",
+   "bucket": "ultra-rare",
+   "level": "70-75",
+   "weight": 1.0,
+   "condition": {
+    "canSeeSky": true,
+    "isThundering": true,
+    "biomes": [
+     "#cobblemon:is_badlands"
+    ]
+   }
+  }
+ ]
+}

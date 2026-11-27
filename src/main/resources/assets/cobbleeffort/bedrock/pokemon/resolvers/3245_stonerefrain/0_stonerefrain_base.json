@@ -1,0 +1,19 @@
+{
+ "species": "cobbleeffort:stonerefrain",
+ "order": 0,
+ "variations": [
+  {
+   "aspects": [],
+   "poser": "cobbleeffort:stonerefrain",
+   "model": "cobbleeffort:stonerefrain.geo",
+   "texture": "cobbleeffort:textures/pokemon/3245_stonerefrain/stonerefrain.png",
+   "layers": []
+  },
+  {
+   "aspects": [
+    "shiny"
+   ],
+   "texture": "cobbleeffort:textures/pokemon/3245_stonerefrain/stonerefrain_shiny.png"
+  }
+ ]
+}

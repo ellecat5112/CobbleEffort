@@ -8,6 +8,7 @@ suspicious gravel in two structures of our own (archaeology loot tables):
   (tar_pit     moved to CobbleEffort: Kanto in 0.69.0 with real tar: Petroleodd is revived from a Bucket of Tar)
   spire_stump  in forests and swamps, a petrified Prototaxites stump with rings on its top, glowing froglight
                "mycelium" and a fallen spire segment; brushing the gravel round it gives a Spire Fossil (Mycolith)
+               or, more rarely, an Axe Fossil (Hewing Horn, the ancient paradox Genesect)
   riverbed     on the bottom of rivers and swamp pools, a patch of gravel, clay and sand with a few stones and old bones
                poking out; brushing its suspicious gravel (8 blocks) gives a Minnow Fossil (Minnolith)
   seabed       the same kind of bed on the sea floor (any ocean); its gravel gives a Telson Fossil (Scorpaddle)
@@ -52,6 +53,10 @@ FOSSILS = {
                    "fossil_name": "Telson Fossil",
                    "lore": "A dark stone from the sea floor with a long tail spike jutting out of it. Revive it at a "
                            "Restoration Tank."},
+    "hewinghorn": {"key": "axe", "item": "axe_fossil", "name": "Axe Fossil", "cmd": 5, "structure": "spire_stump",
+                   "fossil_name": "Axe Fossil",
+                   "lore": "A brown lump of rock with a curved pale horn and bony spikes jutting from it, like a "
+                           "beetle's. Revive it at a Restoration Tank."},
 }
 
 
@@ -152,6 +157,29 @@ def icon_telson():
             xi, yi = int(x) + w, int(y)
             if 0 <= xi < 16 and 0 <= yi < 16:
                 px[xi, yi] = ((150, 120, 110) if i < 6 else (214, 120, 156)) + (255,)
+    return img
+
+
+def icon_axe():
+    """A brown lump of rock with a curved pale horn rising from it and two small bony spikes."""
+    img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+    px = img.load()
+    for y in range(16):
+        for x in range(16):
+            if 8 <= y <= 15 and 2 + abs(y - 11) * 0.5 <= x <= 13 - abs(y - 12) * 0.6:
+                c = (134, 88, 58) if y < 13 else (96, 62, 42)
+                if (x * 5 + y * 3) % 7 == 0:
+                    c = (110, 72, 48)
+                px[x, y] = c + (255,)
+    for i in range(9):                                                               # the curved horn
+        x, y = 5 + math.sin(i / 8 * 2.2) * 2.6, 9 - i
+        for w in range(2 if i < 5 else 1):
+            xi, yi = int(round(x)) + w, int(y)
+            if 0 <= xi < 16 and 0 <= yi < 16:
+                px[xi, yi] = ((236, 226, 196) if i < 7 else (250, 246, 232)) + (255,)
+    for x0, y0 in ((10, 8), (12, 9)):                                                # little bony spikes
+        px[x0, y0] = (226, 218, 190, 255)
+        px[x0, y0 - 1] = (246, 240, 224, 255)
     return img
 
 
@@ -281,7 +309,8 @@ STRUCTURES = {
 }
 
 LOOT = {
-    "spire_stump": [("fossil:mycolith", 3), ("minecraft:brown_mushroom", 3), ("minecraft:stick", 2),
+    "spire_stump": [("fossil:mycolith", 3), ("fossil:hewinghorn", 1), ("minecraft:brown_mushroom", 3),
+                    ("minecraft:stick", 2),
                     ("minecraft:tuff", 2), ("minecraft:bone_meal", 1)],
     "riverbed": [("fossil:minnolith", 5), ("minecraft:clay_ball", 2), ("minecraft:flint", 2), ("minecraft:bone_meal", 1)],
     "seabed": [("fossil:scorpaddle", 5), ("minecraft:prismarine_shard", 2), ("minecraft:nautilus_shell", 1),
@@ -329,7 +358,8 @@ def build(lang):
         lang[f"item.{MOD}.{f['item']}.tooltip"] = f["lore"]
         tex = assets / "textures" / "item" / f"{f['item']}.png"
         tex.parent.mkdir(parents=True, exist_ok=True)
-        {"tar": icon_tar, "spire": icon_spire, "minnow": icon_minnow, "telson": icon_telson}[f["key"]]().save(tex)
+        {"tar": icon_tar, "spire": icon_spire, "minnow": icon_minnow, "telson": icon_telson,
+         "axe": icon_axe}[f["key"]]().save(tex)
         write_json(assets / "models" / "item" / f"{f['item']}.json",
                    {"parent": "minecraft:item/generated", "textures": {"layer0": f"{MOD}:item/{f['item']}"}})
     write_json(RES / "assets" / "minecraft" / "models" / "item" / "echo_shard.json", {

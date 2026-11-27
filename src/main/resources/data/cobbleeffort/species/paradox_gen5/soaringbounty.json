@@ -1,0 +1,178 @@
+{
+ "implemented": true,
+ "nationalPokedexNumber": 3240,
+ "name": "Soaring Bounty",
+ "primaryType": "flying",
+ "secondaryType": "dragon",
+ "maleRatio": -1,
+ "height": 22,
+ "weight": 900,
+ "pokedex": [
+  "cobbleeffort.species.soaringbounty.desc"
+ ],
+ "labels": [
+  "cobbleeffort",
+  "custom",
+  "legendary",
+  "paradox"
+ ],
+ "aspects": [],
+ "abilities": [
+  "protosynthesis"
+ ],
+ "eggGroups": [
+  "undiscovered"
+ ],
+ "baseStats": {
+  "hp": 89,
+  "attack": 125,
+  "defence": 90,
+  "special_attack": 115,
+  "special_defence": 80,
+  "speed": 101
+ },
+ "evYield": {
+  "hp": 0,
+  "attack": 3,
+  "defence": 0,
+  "special_attack": 0,
+  "special_defence": 0,
+  "speed": 0
+ },
+ "baseExperienceYield": 300,
+ "experienceGroup": "slow",
+ "catchRate": 3,
+ "eggCycles": 20,
+ "baseFriendship": 35,
+ "shoulderMountable": false,
+ "baseScale": 0.778,
+ "hitbox": {
+  "width": 2.0,
+  "height": 4.0,
+  "fixed": false
+ },
+ "behaviour": {
+  "resting": {
+   "canSleep": true,
+   "willSleepOnBed": true,
+   "times": [
+    "day"
+   ],
+   "drowsyChance": 0.0014,
+   "rouseChance": 0.0042
+  },
+  "moving": {
+   "walk": {
+    "walkSpeed": 0.3
+   },
+   "swim": {
+    "avoidsWater": true,
+    "canSwimInWater": false
+   },
+   "fly": {
+    "canFly": true,
+    "flySpeedHorizontal": "0.4"
+   }
+  },
+  "combat": {
+   "willDefendOwner": true,
+   "willDefendSelf": true
+  }
+ },
+ "drops": {
+  "amount": 2,
+  "entries": [
+   {
+    "item": "minecraft:feather",
+    "quantityRange": "2-4"
+   },
+   {
+    "item": "minecraft:wheat",
+    "quantityRange": "2-5"
+   },
+   {
+    "item": "cobblemon:sharp_beak",
+    "percentage": 8.0
+   },
+   {
+    "item": "cobblemon:dragon_fang",
+    "percentage": 6.0
+   }
+  ]
+ },
+ "moves": [
+  "1:gust",
+  "1:mudshot",
+  "1:dragonbreath",
+  "10:aerialace",
+  "20:dragonclaw",
+  "30:airslash",
+  "40:earthpower",
+  "50:dragonrush",
+  "60:sandsearstorm",
+  "70:bravebird",
+  "tm:aerialace",
+  "tm:airslash",
+  "tm:bravebird",
+  "tm:fly",
+  "tm:hurricane",
+  "tm:roost",
+  "tm:skyattack",
+  "tm:steelwing",
+  "tm:tailwind",
+  "tm:uturn",
+  "tm:agility",
+  "tm:doubleteam",
+  "tm:swift",
+  "tm:protect",
+  "tm:rest",
+  "tm:substitute",
+  "tm:facade",
+  "tm:sleeptalk",
+  "tm:endure",
+  "tm:terablast",
+  "tm:gigaimpact",
+  "tm:hyperbeam",
+  "tm:sunnyday",
+  "tm:raindance",
+  "tm:defog",
+  "tm:dualwingbeat",
+  "tm:pounce",
+  "tm:takedown",
+  "tm:scaryface",
+  "tm:helpinghand",
+  "tm:dragonpulse",
+  "tm:dragonclaw",
+  "tm:dracometeor",
+  "tm:outrage",
+  "tm:dragondance",
+  "tm:dragontail",
+  "tm:breakingswipe",
+  "tm:scaleshot",
+  "tm:dragoncheer",
+  "tm:twister",
+  "tm:earthquake",
+  "tm:earthpower",
+  "tm:highhorsepower",
+  "tm:dig",
+  "tm:bulldoze",
+  "tm:mudshot",
+  "tm:sandstorm",
+  "tm:stealthrock",
+  "tm:scorchingsands",
+  "tm:rockslide",
+  "tm:stoneedge",
+  "tm:brickbreak",
+  "tm:bulkup",
+  "tm:closecombat",
+  "tm:drainpunch",
+  "tm:focusblast",
+  "tm:lowkick",
+  "tm:reversal",
+  "tm:superpower",
+  "tm:rocksmash",
+  "tm:coaching",
+  "tm:bodypress",
+  "tm:aurasphere"
+ ]
+}
