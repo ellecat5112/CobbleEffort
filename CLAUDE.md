@@ -218,6 +218,13 @@ forms via Cobblemon's cosmetic slot and aspects. Built against Cobblemon 1.8.4 /
   glowing hex magma patches, `plate()`, `earf()` red-edged ears, `hexplate()` stone armour, translucent `crystal()`
   quartz): NIDO_REPLACE poison -> fire/dragon moves; LINE evolve lvl "<x>_stone" = item_interact with
   `cobblemon:<x>_stone` (Nidorino's Moon Stone); badlands/volcanic/savanna spawns.
+  Bulbasaur/Ivysaur/Venusaur (Grass/Psychic mushroom frogs, the user's art, artist not named; `_shroomsaur.py`: palette,
+  `skin(pads)` teal skin with orange joint pads, `stem` gilled cream flesh, `capf` speckled caps (`speck()` jittered
+  grid, some speckles glow), `face_eye` (cheek rings), `cone`/`mushroom`/`leg` builders; caps on a `cap` bone):
+  SHROOM_REPLACE poison -> psychic moves; Venusaur's Slumbering Aura (build.py CUSTOM_ABILITIES, also written by
+  regional.py: onStart flag, first onResidual sleeps every other active Pokémon; tested `scratchpad/tools/slumber_sim.js`);
+  regional.py writes the starter page `data/cobbleeffort/starters/regional.json` ("CobbleEffort Regional", order -96,
+  REGIONAL_STARTERS as "<sp> cobbleeffortian level=10"); spawns in mushroom fields / dark forests.
   Gastly/Haunter/Gengar (Ghost/Fire hellfire forms, after @tomats_art's art; `_hellfire.py`: palette, `gas()` glowing
   translucent puffs, `flames()` fans of flame spikes, `red_spotted()`): FIRE_REPLACE swaps poison moves for fire ones,
   spawns HELLFIRE = hot biomes at night + the Nether (`dimensions` the_nether, `#minecraft:is_nether`). LINE `evolve`

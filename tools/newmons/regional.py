@@ -267,6 +267,14 @@ NIDO_ADD = ["tm:flamethrower", "tm:fireblast", "tm:flamecharge", "tm:dragonclaw"
             "tm:willowisp", "tm:firefang", "tm:dragontail", "tm:scaleshot", "tm:heatwave", "tm:breakingswipe"]
 
 
+SHROOM_REPLACE = {"poisonpowder": "hypnosis", "sludgebomb": "psychic", "venoshock": "psybeam", "toxic": "calmmind",
+                  "acidspray": "confusion", "sludge": "confusion", "poisonjab": "zenheadbutt"}
+SHROOM_DROP = []
+SHROOM_ADD = ["egg:spore", "tm:psychic", "tm:psyshock", "tm:dreameater", "tm:calmmind", "tm:psychicnoise",
+              "tm:dazzlinggleam", "tm:energyball"]
+SHROOM_SPAWN = {"canSeeSky": True, "biomes": ["minecraft:mushroom_fields", "minecraft:dark_forest"]}
+
+
 def NIDO_SPAWNS(bucket, level, weight):
     return [("grounded", {"biomes": ["#cobblemon:is_badlands", "#cobblemon:is_volcanic"], "canSeeSky": True},
              bucket, level, weight),
@@ -411,6 +419,46 @@ LINE = {
         "spawns": [("grounded", UFO_NIGHT, "rare", "30-44", 0.8)],
         "how_where": "deserts, badlands and plains, at night",
         "shiny_note": "Shiny: gold hulls with violet eyes.",
+    },
+    "bulbasaur": {
+        "folder": "0001_bulbasaur", "box": "bulbasaur_cobbleeffortian", "generation": 1,
+        "types": ("grass", "psychic"), "abilities": ["overgrow", "h:effectspore"],
+        "moves_replace": SHROOM_REPLACE, "moves_drop": SHROOM_DROP, "moves_add": SHROOM_ADD + ["1:confusion"],
+        "evolve": ("ivysaur", 16, []),
+        "entry": ("The little mushrooms on its back puff out spores that smell of rain. Anyone who breathes them in "
+                  "dreams of deep, quiet forests, so it naps wherever it likes and nobody minds."),
+        "look": ("a squat teal mushroom frog with a wide head, big green eyes, an open pink mouth, orange joint pads, "
+                 "red-orange toes and small cream mushroom cones on its back"),
+        "spawns": [("grounded", SHROOM_SPAWN, "rare", "5-15", 1.5)],
+        "how_where": "mushroom fields and dark forests (or as a starter, on the CobbleEffort Regional page)",
+        "shiny_note": "Shiny: moonlit blue (aqua skin, violet pads, cobalt caps).",
+    },
+    "ivysaur": {
+        "folder": "0002_ivysaur", "box": "ivysaur_cobbleeffortian", "generation": 1,
+        "types": ("grass", "psychic"), "abilities": ["overgrow", "h:effectspore"],
+        "moves_replace": SHROOM_REPLACE, "moves_drop": SHROOM_DROP, "moves_add": SHROOM_ADD + ["1:confusion", "20:psybeam"],
+        "evolve": ("venusaur", 32, []),
+        "entry": ("Its body has turned to firm mushroom flesh. The speckled cap on its back glitters at night, and its "
+                  "spores lull foes into a doze before it ever needs to fight."),
+        "look": ("a cream mushroom-flesh frog with muscly gilled lumps, cream cones round a tall speckled red "
+                 "mushroom cap, a green head with red cheek rings round orange eyes and red-orange feet"),
+        "spawns": [("grounded", SHROOM_SPAWN, "ultra-rare", "16-31", 0.6)],
+        "how_where": "mushroom fields and dark forests",
+        "shiny_note": "Shiny: moonlit blue (aqua skin, violet pads, cobalt caps).",
+    },
+    "venusaur": {
+        "folder": "0003_venusaur", "box": "venusaur_cobbleeffortian", "generation": 1,
+        "types": ("grass", "psychic"), "abilities": ["slumberingaura", "h:effectspore"],
+        "moves_replace": SHROOM_REPLACE, "moves_drop": SHROOM_DROP,
+        "moves_add": SHROOM_ADD + ["1:confusion", "1:psychic", "36:psyshock", "tm:sleeptalk"],
+        "evolve": None,
+        "entry": ("A cloud of sparkling spores hangs round the caps on its back. Within moments of it appearing, every "
+                  "creature nearby sinks into a deep sleep, which it guards in silence until they wake."),
+        "look": ("a massive cream mushroom-flesh beast with a cluster of speckled strawberry-red caps, pale horn-cones, "
+                 "leaf sprigs at its elbows, a green head with red cheek rings round glowing red eyes and red-tipped feet"),
+        "spawns": [("grounded", SHROOM_SPAWN, "ultra-rare", "32-50", 0.25)],
+        "how_where": "mushroom fields and dark forests (very rarely)",
+        "shiny_note": "Shiny: moonlit blue (aqua skin, violet pads, cobalt caps).",
     },
     "tentacool": {
         "folder": "0072_tentacool", "box": "tentacool_cobbleeffortian",
@@ -576,12 +624,13 @@ LINE = {
         "shiny_note": "Shiny: midnight blue with azure plates and cyan-glowing patches.",
     },
 }
+REGIONAL_STARTERS = ["bulbasaur"]
 SHINY_NOTE = "Shiny: electric blue with orange (feeler, spots and eyes) and teal wings."
 ABILITY_NAMES = {"stench": "Stench", "liquidooze": "Liquid Ooze", "flamebody": "Flame Body", "cursedbody": "Cursed Body", "flashfire": "Flash Fire", "suctioncups": "Suction Cups", "effectspore": "Effect Spore", "ironbarbs": "Iron Barbs", "poisonpoint": "Poison Point", "runaway": "Run Away", "shedskin": "Shed Skin",
                  "poisontouch": "Poison Touch", "tintedlens": "Tinted Lens", "innerfocus": "Inner Focus",
                  "drizzle": "Drizzle", "eartheater": "Earth Eater", "drought": "Drought", "steelworker": "Steelworker",
                  "airlock": "Air Lock", "galewings": "Gale Wings", "rivalry": "Rivalry", "hustle": "Hustle",
-                 "sheerforce": "Sheer Force"}
+                 "sheerforce": "Sheer Force", "overgrow": "Overgrow", "slumberingaura": "Slumbering Aura"}
 
 
 def box_module(name):
@@ -785,6 +834,17 @@ def main():
         old.unlink()
     write_json(data / "spawn_pool_world" / "regional.json",
                {"enabled": True, "neededInstalledMods": [], "neededUninstalledMods": [], "spawns": spawns})
+    import build as nb
+    ab = nb.CUSTOM_ABILITIES["slumberingaura"]                 # Venusaur's ability (also written by build.py)
+    (data / "abilities").mkdir(parents=True, exist_ok=True)
+    (data / "abilities" / "slumberingaura.js").write_text(ab["js"])
+    lang["cobblemon.ability.slumberingaura"] = ab["name"]
+    lang["cobblemon.ability.slumberingaura.desc"] = ab["lang"]
+    write_json(data / "starters" / "regional.json", {         # a starter page of CobbleEffort regional forms
+        "name": "CobbleEffort Regional", "order": -96,
+        "displayName": "cobbleeffort.starterselection.category.regional",
+        "pokemon": [f"{m} {ASPECT} level=10" for m in REGIONAL_STARTERS]})
+    lang["cobbleeffort.starterselection.category.regional"] = "CobbleEffort Regional"
     lang_path.write_text(json.dumps(lang, indent=2, ensure_ascii=False) + "\n")
     write_json(TOOLS / "preview" / "manifest_regional.json", manifest)
     print(f"regional forms: {', '.join(LINE)} ({ASPECT})")

@@ -269,6 +269,63 @@
       }
     },
     {
+      "id": "bulbasaur-cobbleeffortian-1",
+      "pokemon": "bulbasaur cobbleeffortian",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "rare",
+      "level": "5-15",
+      "weight": 1.5,
+      "condition": {
+        "canSeeSky": true,
+        "biomes": [
+          "minecraft:mushroom_fields",
+          "minecraft:dark_forest"
+        ]
+      }
+    },
+    {
+      "id": "ivysaur-cobbleeffortian-1",
+      "pokemon": "ivysaur cobbleeffortian",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "ultra-rare",
+      "level": "16-31",
+      "weight": 0.6,
+      "condition": {
+        "canSeeSky": true,
+        "biomes": [
+          "minecraft:mushroom_fields",
+          "minecraft:dark_forest"
+        ]
+      }
+    },
+    {
+      "id": "venusaur-cobbleeffortian-1",
+      "pokemon": "venusaur cobbleeffortian",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "ultra-rare",
+      "level": "32-50",
+      "weight": 0.25,
+      "condition": {
+        "canSeeSky": true,
+        "biomes": [
+          "minecraft:mushroom_fields",
+          "minecraft:dark_forest"
+        ]
+      }
+    },
+    {
       "id": "tentacool-cobbleeffortian-1",
       "pokemon": "tentacool cobbleeffortian",
       "presets": [

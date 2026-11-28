@@ -252,6 +252,78 @@
     ]
   },
   {
+    "species": "bulbasaur_cobbleeffortian",
+    "folder": "0001_bulbasaur",
+    "model": "cobbleeffort:bulbasaur_cobbleeffortian.geo",
+    "original": "cobblemon:textures/pokemon/0001_bulbasaur/bulbasaur.png",
+    "retextured": "cobbleeffort:textures/pokemon/regional/0001_bulbasaur/bulbasaur_cobbleeffortian.png",
+    "layers": []
+  },
+  {
+    "species": "bulbasaur_cobbleeffortian_shiny",
+    "folder": "0001_bulbasaur",
+    "model": "cobbleeffort:bulbasaur_cobbleeffortian.geo",
+    "original": "cobblemon:textures/pokemon/0001_bulbasaur/bulbasaur_shiny.png",
+    "retextured": "cobbleeffort:textures/pokemon/regional/0001_bulbasaur/bulbasaur_cobbleeffortian_shiny.png",
+    "layers": []
+  },
+  {
+    "species": "ivysaur_cobbleeffortian",
+    "folder": "0002_ivysaur",
+    "model": "cobbleeffort:ivysaur_cobbleeffortian.geo",
+    "original": "cobblemon:textures/pokemon/0002_ivysaur/ivysaur.png",
+    "retextured": "cobbleeffort:textures/pokemon/regional/0002_ivysaur/ivysaur_cobbleeffortian.png",
+    "layers": [
+      {
+        "original": null,
+        "emissive": true,
+        "retextured": "cobbleeffort:textures/pokemon/regional/0002_ivysaur/ivysaur_cobbleeffortian_glow_0.png"
+      }
+    ]
+  },
+  {
+    "species": "ivysaur_cobbleeffortian_shiny",
+    "folder": "0002_ivysaur",
+    "model": "cobbleeffort:ivysaur_cobbleeffortian.geo",
+    "original": "cobblemon:textures/pokemon/0002_ivysaur/ivysaur_shiny.png",
+    "retextured": "cobbleeffort:textures/pokemon/regional/0002_ivysaur/ivysaur_cobbleeffortian_shiny.png",
+    "layers": [
+      {
+        "original": null,
+        "emissive": true,
+        "retextured": "cobbleeffort:textures/pokemon/regional/0002_ivysaur/ivysaur_cobbleeffortian_shiny_glow_0.png"
+      }
+    ]
+  },
+  {
+    "species": "venusaur_cobbleeffortian",
+    "folder": "0003_venusaur",
+    "model": "cobbleeffort:venusaur_cobbleeffortian.geo",
+    "original": "cobblemon:textures/pokemon/0003_venusaur/venusaur.png",
+    "retextured": "cobbleeffort:textures/pokemon/regional/0003_venusaur/venusaur_cobbleeffortian.png",
+    "layers": [
+      {
+        "original": null,
+        "emissive": true,
+        "retextured": "cobbleeffort:textures/pokemon/regional/0003_venusaur/venusaur_cobbleeffortian_glow_0.png"
+      }
+    ]
+  },
+  {
+    "species": "venusaur_cobbleeffortian_shiny",
+    "folder": "0003_venusaur",
+    "model": "cobbleeffort:venusaur_cobbleeffortian.geo",
+    "original": "cobblemon:textures/pokemon/0003_venusaur/venusaur_shiny.png",
+    "retextured": "cobbleeffort:textures/pokemon/regional/0003_venusaur/venusaur_cobbleeffortian_shiny.png",
+    "layers": [
+      {
+        "original": null,
+        "emissive": true,
+        "retextured": "cobbleeffort:textures/pokemon/regional/0003_venusaur/venusaur_cobbleeffortian_shiny_glow_0.png"
+      }
+    ]
+  },
+  {
     "species": "tentacool_cobbleeffortian",
     "folder": "0072_tentacool",
     "model": "cobbleeffort:tentacool_cobbleeffortian.geo",

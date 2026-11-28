@@ -2,7 +2,7 @@
                      CobbleEffort @VERSION@: extra cosmetic forms for Cobblemon                     
 ====================================================================================================
 
-CobbleEffort adds 41 collections of cosmetic forms (1488 Pokemon) to Cobblemon, plus 297 new
+CobbleEffort adds 41 collections of cosmetic forms (1488 Pokemon) to Cobblemon, plus 300 new
 Pokemon. Each form is a new look for an existing Cobblemon model. Every cosmetic covers whole
 evolutionary lines: if one stage has it, its pre-evolutions and evolutions have it too, and the look
 stays through evolution, gender, regional forms, megas and shinies (shinies get their own version).
@@ -1664,6 +1664,35 @@ NEW POKEMON
 CobbleEffort's own Pokemon, each with a model, animations, a shiny and a way to get them. They are
 on the CobbleEffort page of the Pokedex; in commands use the namespaced id, e.g. /pokegive
 cobbleeffort:cavitot.
+
+#0001 BULBASAUR (COBBLEEFFORT FORM)  (Grass / Psychic; Overgrow / Effect Spore (hidden))
+  a squat teal mushroom frog with a wide head, big green eyes, an open pink mouth, orange joint
+  pads, red-orange toes and small cream mushroom cones on its back
+  Stats: HP 45  Atk 49  Def 49  SpA 65  SpD 65  Spe 45  (total 318)
+  Pokedex: "The little mushrooms on its back puff out spores that smell of rain. Anyone who breathes
+  them in dreams of deep, quiet forests, so it naps wherever it likes and nobody minds."
+  * Wild: rare in mushroom fields and dark forests (or as a starter, on the CobbleEffort Regional
+    page).
+  * Evolves into the CobbleEffort Ivysaur at level 16.
+
+#0002 IVYSAUR (COBBLEEFFORT FORM)  (Grass / Psychic; Overgrow / Effect Spore (hidden))
+  a cream mushroom-flesh frog with muscly gilled lumps, cream cones round a tall speckled red
+  mushroom cap, a green head with red cheek rings round orange eyes and red-orange feet
+  Stats: HP 60  Atk 62  Def 63  SpA 80  SpD 80  Spe 60  (total 405)
+  Pokedex: "Its body has turned to firm mushroom flesh. The speckled cap on its back glitters at
+  night, and its spores lull foes into a doze before it ever needs to fight."
+  * Wild: ultra-rare in mushroom fields and dark forests.
+  * Evolves into the CobbleEffort Venusaur at level 32.
+
+#0003 VENUSAUR (COBBLEEFFORT FORM)  (Grass / Psychic; Slumbering Aura / Effect Spore (hidden))
+  a massive cream mushroom-flesh beast with a cluster of speckled strawberry-red caps, pale horn-
+  cones, leaf sprigs at its elbows, a green head with red cheek rings round glowing red eyes and
+  red-tipped feet
+  Stats: HP 80  Atk 82  Def 83  SpA 100  SpD 100  Spe 80  (total 525)
+  Pokedex: "A cloud of sparkling spores hangs round the caps on its back. Within moments of it
+  appearing, every creature nearby sinks into a deep sleep, which it guards in silence until they
+  wake."
+  * Wild: ultra-rare in mushroom fields and dark forests (very rarely).
 
 #0010 CATERPIE (COBBLEEFFORT FORM)  (Bug / Poison; Poison Point / Run Away (hidden))
   purple with a pink forked feeler, a cream belly and a curled yellow tail tip

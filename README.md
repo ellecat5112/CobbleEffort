@@ -2200,6 +2200,21 @@ level 16, Nidorino with a Moon Stone. Shiny: midnight blue with azure plates and
 
 ![The CobbleEffort Nidoran♂, Nidorino and Nidoking (top) and their shinies](docs/regional_nidoran.png)
 
+### CobbleEffort Bulbasaur, Ivysaur and Venusaur (Grass/Psychic mushroom frogs)
+
+After the art the user shared (artist not named): **Bulbasaur** is a squat teal mushroom frog with orange joint pads,
+red-orange toes and gilled cream mushroom cones on its back; **Ivysaur** has grown cream, gilled mushroom flesh, a tall
+speckled red cap and red cheek rings round its eyes; **Venusaur** is a massive mushroom beast under a cluster of
+strawberry-red caps whose sparkles glow, with horn-cones, leaf sprigs and glowing red eyes. All three have their own
+models. Grass/Psychic: their poison moves become psychic ones (Poison Powder Hypnosis, Sludge Bomb Psychic, Venoshock
+Psybeam...), plus Confusion, Spore (egg) and Psychic/Psyshock/Dream Eater/Calm Mind by TM. Overgrow (hidden Effect
+Spore); Venusaur's ability is **Slumbering Aura**: after it is sent out, every other Pokémon on the field falls asleep
+at the end of that turn. Evolves at 16 and 32 like the originals. **Pick the CobbleEffort Bulbasaur as your starter**
+on the new **CobbleEffort Regional** page of the starter screen; wild, they are rare in mushroom fields and dark
+forests. Shiny: moonlit blue (aqua skin, violet pads, cobalt caps).
+
+![The CobbleEffort Bulbasaur, Ivysaur and Venusaur: front, back and shiny](docs/regional_bulbasaur.png)
+
 ## CobbleEffort: Pokeizer (your own 3D models as Pokémon)
 
 **CobbleEffort: Pokeizer** (`pokeizer/`, its own zip; needs Cobblemon 1.8.4 + Architectury API, not CobbleEffort)
