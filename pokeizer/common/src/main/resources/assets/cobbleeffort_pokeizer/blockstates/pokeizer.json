@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "cobbleeffort_pokeizer:block/pokeizer"
+  },
+  "facing=east": {
+   "model": "cobbleeffort_pokeizer:block/pokeizer",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "cobbleeffort_pokeizer:block/pokeizer",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "cobbleeffort_pokeizer:block/pokeizer",
+   "y": 270
+  }
+ }
+}

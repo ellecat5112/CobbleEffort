@@ -152,6 +152,7 @@ def main():
     ap.add_argument("--fusion")
     ap.add_argument("--digital")
     ap.add_argument("--encore")
+    ap.add_argument("--pokeizer")
     ap.add_argument("--readme", action="append", default=[], help="Mod=path (README/LICENSE files to include)")
     ap.add_argument("--limit", type=float, default=19.5)
     ap.add_argument("--loader", default="Fabric")
@@ -171,7 +172,7 @@ def main():
     mods = {"CobbleEffort": [("CobbleEffort (core)", core_path)]}
     for key, label in (("distortion", "CobbleEffort: Distortion"), ("kanto", "CobbleEffort: Kanto"),
                        ("fusion", "CobbleEffort: Fusion"), ("digital", "CobbleEffort: Digital"),
-                       ("encore", "CobbleEffort: Encore")):
+                       ("encore", "CobbleEffort: Encore"), ("pokeizer", "CobbleEffort: Pokeizer")):
         src = getattr(a, key)
         if not src:
             continue

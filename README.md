@@ -2200,6 +2200,27 @@ level 16, Nidorino with a Moon Stone. Shiny: midnight blue with azure plates and
 
 ![The CobbleEffort Nidoran♂, Nidorino and Nidoking (top) and their shinies](docs/regional_nidoran.png)
 
+## CobbleEffort: Pokeizer (your own 3D models as Pokémon)
+
+**CobbleEffort: Pokeizer** (`pokeizer/`, its own zip; needs Cobblemon 1.8.4 + Architectury API, not CobbleEffort)
+adds the **Pokeizer** block. Right-click it, pick a model file from your game folder's `pokeizer_models` folder
+(**.glb/.gltf** with colours and textures, **.obj** with its .mtl and textures, **.stl**, **.ply**; Blender's .blend and
+.fbx must be exported as glTF or OBJ first), set which way is up, turn it to face you, choose the detail and number of
+colours, and watch it turn in the preview (or coloured by bone). Your game voxelises it; the server's rule-based
+rigger finds legs, head, arms, wings, tail and other parts, picks a **prefab** (biped, quadruped, floater, serpent:
+each with idle, walk, battle, sleep, cry, move and faint animations, the same rig as our hand-built Pokémon) and
+covers each part with Cobblemon-style boxes and shaded box-UV textures, plus a hue-turned shiny. The **builder**
+suggests types (from its colours and shape), base stats (from its size and build), abilities, level-up/TM moves,
+catch rate, growth, egg groups, spawns and a Pokédex entry; change any of it, set what it evolves into or from (any
+species, or another creation), press **Create!**. The server checks everything against Cobblemon's registries and
+saves the creation in the world: a data pack (species, spawns, evolutions, the Pokeizer Pokédex) and a resource pack
+every player downloads when they join. Cobblemon loads species once per server, so a creation joins the game after
+the world restarts (single player: Save and Quit and reopen). `/pokeizer list|info|delete`, operators'
+`/pokeizer import <file>` (builds from `<world>/pokeizer/import/`), game rules `pokeizerOpsOnly`,
+`pokeizerMaxPerPlayer`, `pokeizerMaxDetail`.
+
+![Pokeizer test creations: biped, quadruped, winged floater, serpent and a Tripo export, normal / by bone / shiny](docs/pokeizer.png)
+
 ## CobbleEffort: Encore (singers and music discs)
 
 **CobbleEffort: Encore** (`encore/`, its own zip; needs CobbleEffort: Distortion 0.17.0+, which adds the **Music** type

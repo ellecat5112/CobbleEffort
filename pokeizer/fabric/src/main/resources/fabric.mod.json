@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "cobbleeffort_pokeizer",
+  "version": "${version}",
+  "name": "CobbleEffort: Pokeizer",
+  "description": "The Pokeizer block turns your own 3D model files (glTF/GLB, OBJ, STL, PLY) into new Pokémon: auto-rigged on prefab skeletons, animated, textured, with a builder for types, stats, abilities, moves, evolutions and spawns.",
+  "authors": ["ellecat5112"],
+  "contact": {"sources": "https://github.com/ellecat5112/CobbleEffort"},
+  "license": "CC-BY-NC-4.0",
+  "icon": "assets/cobbleeffort_pokeizer/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["io.github.cobbleeffort.pokeizer.fabric.PokeizerFabric"],
+    "client": ["io.github.cobbleeffort.pokeizer.fabric.PokeizerFabricClient"]
+  },
+  "mixins": ["cobbleeffort_pokeizer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "architectury": ">=13.0.8",
+    "cobblemon": ">=1.8.4"
+  },
+  "recommends": {
+    "cobbleeffort": "*"
+  }
+}

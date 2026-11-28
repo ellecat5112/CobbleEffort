@@ -704,6 +704,42 @@ forms via Cobblemon's cosmetic slot and aspects. Built against Cobblemon 1.8.4 /
   builds) from `encore/libs/` (a copy of Central's jar: Central rate-limited this machine). The client half can't be
   run here (no display): test MP3 decoding with the javac harness in the scratchpad (stubs for AudioStream/BufferUtils).
   Engine test: `scratchpad/tools/music_sim.js <sd> <distortion data> <encore data/cobbleeffort>`.
+- **CobbleEffort: Pokeizer** (`pokeizer/`, a sixth add-on, Architectury like Kanto (compiles against Cobblemon);
+  `./gradlew build` in `pokeizer/` -> `build/libs/cobbleeffort-pokeizer-<v>.zip`; `tools/make_assets.py` draws the block and
+  writes its data; the user's request: a block that turns any model file into a new Pokémon). The pure-Java pipeline
+  (`pipeline/`, no Minecraft imports, testable with javac + Gson: `scratchpad/pkz/harness/run.sh <detail> files...` and
+  `render.py` -> contact sheet incl. a by-bone view): `ModelFile` -> `Gltf` (GLB/glTF: node TRS/matrices, base colour
+  factor/texture, COLOR_0; Draco/meshopt refused), `Obj` (+MTL Kd/map_Kd, vertex colours), `Stl` (ASCII/binary, VisCAM
+  colours), `Ply` (ascii/binary, vertex/face colours, TextureFile); .blend/.fbx get an "export glTF/OBJ" note. `Mesh.orient`
+  (up axis, quarter turns, mirror; frame = glTF's: y up, front +z, +x the creature's left) -> `Voxels.of` (triangle sampling
+  <= 0.35 voxel, nearest-sample colour per voxel: crisp part boundaries, outside flood fill, pieces < 2% of the biggest
+  dropped, z mirrored to Cobblemon's front -z, CIELAB k-means palette) -> `Rig.of` (legs = leg-shaped ground pieces of
+  the highest slab with the most of them (span <= 1.6x height, sizes within 0.3-3.5x the median, <= 8); head = narrowest
+  neck slice (upright) or front slice (long bodies), else top 30% (bipeds) / front 25% (quadrupeds, serpents); torso =
+  largest component of a Euclidean opening (Felzenszwalb EDT; the dilation EDT must NOT treat the grid border as seed),
+  r = 0.72 x max depth, shrunk x0.8 while a "limb" outgrows the core; voxels within 2.6 of the core stay torso; parts:
+  flat pairs = wings, side pairs = arms, back-pointing = tail, a big top/front part = head when none was found; others
+  `part<n>[_left|_right]` sway; serpents split their back 55% into `tail`; floaters lifted 15%; `backwards` flags long
+  bodies whose back end is bigger and higher) -> `ModelBuilder` (greedy covering boxes per bone (6 growth orders, most new
+  voxels), shelf-packed box UV (_boxmodel's face layout), K = 4/2/1 by size, shading: lit tops, dark bottoms, side
+  gradient by global height, crease AO, darker silhouette rims; shiny = hue turn 0.4 of colourful colours; geo + locators,
+  `Anims` = a Java port of tools/megas/_rig.py (animations + poser), resolver) -> `Designer` (types from colour hue/sat/val by
+  surface area + shape: wings Flying, floater Ghost/Psychic, 6+ legs Bug, serpent Dragon; BST from height; stat weights
+  from fill/legs/arms/wings/kind/types; abilities/moves/TMs/biomes tables like digimon_gen's; `check()` validates a design)
+  -> `SpeciesWriter` (species, species_additions for the pre-evolution, spawn_pool_world, dex entry, lang).
+  Mod: `PokeizerBlock` (use -> client screen), `PokeizerScreen` (page 1 file list from <game dir>/pokeizer_models, options,
+  software `Preview` turntable in a DynamicTexture; pages 2-5 builder), `Packets` (Upload chunks <= 30 000 B, Analyse,
+  Create, RequestFile; Reply/Manifest/FileData), `Workshop` (analyse/create on a single worker thread, `KNOWN` = Cobblemon
+  registries, names -> ids via `Designer.slug`, dex from 7001), `Store` (<world>/pokeizer/{creations.json, designs, voxels,
+  import, pack/} + <world>/datapacks/pokeizer (format 48; enabled automatically at the next start), shared lang + Pokeizer
+  dex rebuilt each time), `Sync` (manifest on join/after creating; files 4 x 256 KB a tick), client `ClientPack`
+  (<game dir>/pokeizer/pack mirrors the server's, reloads resources once) added by `mixin/PackRepositoryMixin` (client
+  only, `require = 0`, keeps `sources` mutable for NeoForge's addPackFinder). Species are NOT hot-loaded (Cobblemon:
+  "species are not safe to reload"): creations join after a restart. `/pokeizer list|info|delete|import`, rules
+  pokeizerOpsOnly / pokeizerMaxPerPlayer / pokeizerMaxDetail. Client test without a display: `scratchpad/client/run.sh
+  <model>` = production Fabric client (loader 0.17.2 from srv/libraries, Loom-cached client jar, libraries, assets) under
+  xvfb-run with Mesa swrast, joining `scratchpad/srv2` (port 25566, Cobblemon + Pokeizer only); `client/SelfTest`
+  (-Dpokeizer.selftest=<file> -Dpokeizer.server=host:port) walks the screen and saves screenshots/pokeizer_*.png.
 - Paradox megas: `tools/megas/build.py --cobblemon <res>` (switches off every layer the stack's resolvers give the base
   form, since Cobblemon merges layers by name into the mega; config for all 22 in MEGAS: types, ability, stats = base + 100 with Ancient
   odd / Future even, stone, recipe, dex text). One hand-built box model per mega in `tools/megas/models/<species>.py`

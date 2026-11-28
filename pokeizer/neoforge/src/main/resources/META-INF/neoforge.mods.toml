@@ -1,0 +1,45 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "CC-BY-NC-4.0"
+
+[[mixins]]
+config = "cobbleeffort_pokeizer.mixins.json"
+
+[[mods]]
+modId = "cobbleeffort_pokeizer"
+version = "${version}"
+displayName = "CobbleEffort: Pokeizer"
+authors = "ellecat5112"
+logoFile = "assets/cobbleeffort_pokeizer/icon.png"
+description = '''
+The Pokeizer block turns your own 3D model files (glTF/GLB, OBJ, STL, PLY) into new Pokémon: auto-rigged on prefab skeletons, animated, textured, with a builder for types, stats, abilities, moves, evolutions and spawns.
+'''
+
+[[dependencies.cobbleeffort_pokeizer]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.214,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.cobbleeffort_pokeizer]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.cobbleeffort_pokeizer]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.8,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.cobbleeffort_pokeizer]]
+modId = "cobblemon"
+type = "required"
+versionRange = "[1.8.4,)"
+ordering = "AFTER"
+side = "BOTH"
+
